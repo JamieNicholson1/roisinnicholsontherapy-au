@@ -1,0 +1,24 @@
+import type { MetadataRoute } from "next"
+import { siteConfig } from "@/lib/constants"
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const routes = [
+    { path: "", priority: 1.0 },
+    { path: "/miscarriage-counselling", priority: 0.9 },
+    { path: "/stillbirth-support", priority: 0.9 },
+    { path: "/pregnancy-after-loss", priority: 0.9 },
+    { path: "/therapy", priority: 0.8 },
+    { path: "/about", priority: 0.8 },
+    { path: "/pricing", priority: 0.7 },
+    { path: "/grief-course", priority: 0.7 },
+    { path: "/privacy-policy", priority: 0.2 },
+    { path: "/terms-conditions", priority: 0.2 },
+  ]
+
+  return routes.map((route) => ({
+    url: `${siteConfig.url}${route.path}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: route.priority,
+  }))
+}
