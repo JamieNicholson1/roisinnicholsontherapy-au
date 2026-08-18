@@ -10,9 +10,16 @@ Therapy** (Still Held was explored and dropped).
 - [ ] **Register domains** (ABN exists, so can be done today):
       `roisinnicholsontherapy.com.au` (primary),
       `babylosstherapy.com.au` (defensive, redirect to primary)
-- [ ] **New Mailchimp audience** for AU waitlist; set env vars on Vercel:
-      `MAILCHIMP_API_KEY`, `MAILCHIMP_LIST_ID`, `MAILCHIMP_SERVER_PREFIX`.
-      NOTE: `.env.local` in this repo currently holds the UK keys — replace.
+- [x] **Mailchimp** — DONE (Aug 2026): decided to share the single existing
+      audience (paid plan bills per contact; separate AU audience would
+      double-count anyone on both). AU signups are tagged `source:au-site`
+      plus `country:` and `support:` tags. Env vars set on Vercel production.
+      Tested end-to-end on the live site. To segment AU signups in
+      Mailchimp: Audience > Tags > `source:au-site`.
+- [ ] **UK site**: add reciprocal hreflang tags (`en-GB` self, `en-AU` ->
+      www.roisinnicholsontherapy.com.au, `x-default` -> UK). The AU site
+      already emits its half. Optionally tag UK-site signups
+      `source:uk-site` for symmetry.
 - [ ] **Email address**: set up info@roisinnicholsontherapy.com.au
       (referenced throughout site)
 - [ ] **Confirm session price**: currently A$220 / 50 min (brief said
