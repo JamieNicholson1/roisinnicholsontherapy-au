@@ -133,8 +133,10 @@ export async function POST(request: Request) {
     const alreadySubscribed =
       memberData.status === "subscribed" && memberRes.status === 200
 
-    // Step 2: Add tags — "waitlist" + country + support type
+    // Step 2: Add tags — source site + "waitlist" + country + support type
+    // "source:au-site" distinguishes AU signups from UK-site signups in the shared audience
     const tags: { name: string; status: string }[] = [
+      { name: "source:au-site", status: "active" },
       { name: "waitlist", status: "active" },
       { name: `country:${country}`, status: "active" },
       { name: `support:${support}`, status: "active" },

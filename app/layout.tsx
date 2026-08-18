@@ -41,6 +41,11 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: '/',
+    languages: {
+      'en-AU': 'https://www.roisinnicholsontherapy.com.au',
+      'en-GB': 'https://www.roisinnicholsontherapy.com',
+      'x-default': 'https://www.roisinnicholsontherapy.com',
+    },
   },
   openGraph: {
     type: 'website',
