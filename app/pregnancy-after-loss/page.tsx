@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { CTASection } from "@/components/cta-section"
+import { Testimonials, allTestimonials } from "@/components/testimonials"
 
 export const metadata: Metadata = {
   title: "Pregnancy After Loss Support Australia — Online Counselling",
@@ -32,14 +33,52 @@ const faqs = [
   },
 ]
 
-const faqStructuredData = {
+const structuredData = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.question,
-    acceptedAnswer: { "@type": "Answer", text: f.answer },
-  })),
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    },
+    {
+      "@type": "Service",
+      name: "Pregnancy After Loss Support",
+      serviceType: "Perinatal counselling",
+      description:
+        "Online counselling for pregnancy after miscarriage or stillbirth across Australia. Support for anxiety, bonding and medical appointments from a therapist with lived experience.",
+      provider: {
+        "@id": "https://www.roisinnicholsontherapy.com.au/#organization",
+      },
+      areaServed: { "@type": "Country", name: "Australia" },
+      availableChannel: {
+        "@type": "ServiceChannel",
+        serviceUrl:
+          "https://www.roisinnicholsontherapy.com.au/pregnancy-after-loss",
+        name: "Online video sessions",
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.roisinnicholsontherapy.com.au/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Pregnancy After Loss",
+          item: "https://www.roisinnicholsontherapy.com.au/pregnancy-after-loss",
+        },
+      ],
+    },
+  ],
 }
 
 export default function PregnancyAfterLossPage() {
@@ -47,7 +86,7 @@ export default function PregnancyAfterLossPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
       {/* Hero */}
@@ -160,6 +199,12 @@ export default function PregnancyAfterLossPage() {
           </div>
         </div>
       </section>
+
+      {/* Testimonial */}
+      <Testimonials
+        heading="From a Client Who Has Been Where You Are"
+        testimonials={[allTestimonials[0]]}
+      />
 
       {/* FAQ */}
       <section className="py-20 md:py-28">

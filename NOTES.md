@@ -1,87 +1,90 @@
-# Still Held — Launch Notes & Follow-Ups
+# Roisin Nicholson Therapy (AU) — Launch Notes & Follow-Ups
 
-Working notes for the Still Held (stillheld.com.au) launch. This repo was
-forked from the UK site (roisinnicholsontherapy.com) on 9 Aug 2026.
+Working notes for the Australian site launch (roisinnicholsontherapy.com.au).
+This repo was forked from the UK site (roisinnicholsontherapy.com) on
+9 Aug 2026. Brand decision updated 16 Aug 2026: keeping **Roisin Nicholson
+Therapy** (Still Held was explored and dropped).
 
 ## Blocking before deploy
 
 - [ ] **Register domains** (ABN exists, so can be done today):
-      `stillheld.com.au` (primary), `stillheld.au`, `stillheldtherapy.com.au`,
+      `roisinnicholsontherapy.com.au` (primary),
       `babylosstherapy.com.au` (defensive, redirect to primary)
-- [ ] **Claim Instagram handles**: check `@stillheld` in-app and claim
-      immediately; also `@stillheld.therapy`, `@stillheld.au`.
-      Note: a Canadian non-profit "Still Held Pregnancy and Infant Loss
-      Foundation" (incorporated Jan 2026, Hamilton ON) exists and owns
-      stillheld.com — claiming the IG handle first matters.
 - [ ] **New Mailchimp audience** for AU waitlist; set env vars on Vercel:
-      `MAILCHIMP_API_KEY`, `MAILCHIMP_LIST_ID`, `MAILCHIMP_SERVER_PREFIX`
-- [ ] **Email address**: set up hello@stillheld.com.au (currently referenced
-      throughout site)
+      `MAILCHIMP_API_KEY`, `MAILCHIMP_LIST_ID`, `MAILCHIMP_SERVER_PREFIX`.
+      NOTE: `.env.local` in this repo currently holds the UK keys — replace.
+- [ ] **Email address**: set up info@roisinnicholsontherapy.com.au
+      (referenced throughout site)
 - [ ] **Confirm session price**: currently A$220 / 50 min (brief said
       "over A$200")
 - [ ] New Vercel project + point domain
 
-## Content follow-ups (from Jamie, 9 Aug 2026)
+## Content follow-ups (from Jamie)
 
-- [ ] **Full qualifications list** — Jamie to get from Roisin: degree titles,
-      institutions, years, BACP accreditation year, specialist trainings,
-      client hours. Update About page credentials section.
-- [ ] **ACA / PACFA registration numbers** — registration in progress for
-      both; publish numbers when they land, update the "underway" wording in
-      About credentials + add to JSON-LD.
-- [ ] **Testimonials** — Jamie asking Roisin for consented client/course
-      testimonials. Add a testimonials section to homepage + service pages.
-- [ ] **Press & podcasts** — Roisin appeared on two podcasts and was featured
-      in The Irish Times (article on grief and living abroad). Jamie to find
-      links. Add an "As featured in" strip + link them (E-E-A-T + backlinks).
-- [ ] **Meta Pixel** — removed the UK pixel from layout.tsx. Create a new
-      pixel for Still Held if running Meta ads, re-add to layout.
+- [x] **Two client reviews** — DONE: Amy (first-name consent) + F, 35
+      (gender/age consent). Live on homepage + miscarriage-counselling +
+      pregnancy-after-loss pages.
+- [x] **Full qualifications list** — DONE: MA Nottingham 2019, BACP Accred
+      2021, Foundation for Infant Loss 2024, Rainbow Baby Specialist 2024,
+      EMDR completing Sept 2026, 7 yrs/2,000+ hrs. On About + JSON-LD.
+- [ ] **PACFA registration** — waiting on supervisor form, then application
+      goes in (VETASSESS qualification assessment already positive). ACA
+      status unclear — confirm with Roisin. Publish membership number when
+      it lands; update "in progress" wording on About.
+- [ ] **EMDR** — update About credential to "EMDR trained" after Sept 2026.
+- [x] **Press & podcasts** — DONE: Irish Times feature (Mar 2026) + two
+      Healing After Infant Loss podcast episodes, linked on About page.
+- [ ] **Meta Pixel** — UK pixel removed from layout.tsx. Create a new pixel
+      for the AU site if running Meta ads.
 - [ ] **OG image** — create a branded Open Graph image (1200x630) and add
-      `images` to the openGraph/twitter metadata in layout.tsx.
-- [ ] **Hero/portrait images** — currently reusing UK site images in
-      /public/images. Consider a Perth-era photoshoot for the AU brand.
+      `images` to openGraph/twitter metadata in layout.tsx.
+- [ ] **Images** — new Perth golden-hour portraits installed (homepage/About).
+      Still reusing UK shots: roisin-therapy.jpg (Therapy page, square),
+      roisin-lifestyle.jpg (About outside-of-work, square), hero-bg.jpg
+      (homepage hero background). Replace when more AU photos exist.
 
 ## Legal / compliance
 
 - [ ] Terms & privacy adapted from UK versions (jurisdiction → Australia,
-      Privacy Act 1988, OAIC, AU crisis lines). **Needs a proper review by an
-      Australian lawyer** — especially therapy service terms and course refund
-      policy under Australian Consumer Law.
-- [ ] Confirm whether counselling services are GST-free (health services
-      exemption) or GST applies to the A$220 price. Talk to an AU accountant.
-- [ ] Business name registration for "Still Held" under the ABN (ASIC).
+      Privacy Act 1988, OAIC, AU crisis lines). **Needs review by an
+      Australian lawyer** — especially course refund policy under Australian
+      Consumer Law.
+- [ ] Confirm GST treatment of counselling fees (health services exemption?)
+      with an AU accountant.
 - [ ] Professional indemnity insurance valid for practising in Australia.
-- [ ] Consider AU trademark application for "Still Held" (IP Australia) given
-      the Canadian namesake.
 
 ## SEO growth tasks (post-launch)
 
-- [ ] Google Business Profile: "Still Held — Baby Loss Therapy" (Perth,
-      online service area). Single biggest local-search lever.
+- [ ] Google Business Profile: "Roisin Nicholson Therapy — Baby Loss
+      Counselling" (Perth, online service area). Biggest local-search lever.
 - [ ] Google Search Console: verify domain, submit sitemap.
 - [ ] Backlink outreach: Red Nose Grief and Loss, Pink Elephants Support
       Network, Bears of Hope, COPE directory, GP referral lists, AU
-      counselling directories (e.g. Psychology Today AU, GoodTherapy).
+      counselling directories.
 - [ ] Blog/articles targeting long-tail queries ("what to say to someone
       whose baby died", "returning to work after stillbirth australia", etc.)
 - [ ] When UK site winds down: 301-redirect roisinnicholsontherapy.com to
-      stillheld.com.au to transfer domain authority.
+      the .com.au to transfer domain authority.
 
-## Strategy decisions made (9 Aug 2026)
+## Strategy decisions made
 
-- Brand: **Still Held** — premium umbrella brand, Roisin as the face.
-- Domain: stillheld.com.au primary; babylosstherapy.com.au defensive.
+- Brand: **Roisin Nicholson Therapy** (16 Aug 2026) — continuity with her
+  .com, Instagram (@roisinnicholson.therapy, 10k followers) and UK identity.
+  "Still Held" was explored (domains were available; a Canadian namesake
+  foundation exists) and dropped in favour of her name.
+- Palette: UK sage/cream retained for brand continuity across both sites.
+- Domain: roisinnicholsontherapy.com.au primary; babylosstherapy.com.au
+  defensive.
 - SEO strategy: keyword targeting via service pages
   (/miscarriage-counselling, /stillbirth-support, /pregnancy-after-loss),
   not via the domain name.
 - Business model: Phase 1 = premium 1:1 therapy (A$220, waitlist-gated) to
-  fund transition off UK evening clients. Phase 2 = rebuild course funnel
-  under Still Held. Phase 3 = professional training arm using "perinatal
-  loss" language for clinicians/midwives.
+  fund transition off UK evening clients. Phase 2 = rebuild course funnel.
+  Phase 3 = professional training arm using "perinatal loss" language for
+  clinicians/midwives (can live under a product brand later).
 - Terminology: consumer pages use "baby loss / miscarriage / stillbirth"
   (what parents search); "perinatal loss" reserved for future professional
   audience.
-- The existing Teachery course stays linked as-is for launch; rebrand under
-  Still Held later.
+- The existing Teachery course stays linked as-is for launch.
 - Arlo's name is public and used on the site (About, homepage, stillbirth
-  page) — per Jamie, 9 Aug 2026.
+  page) — per Jamie, 9 Aug 2026. Roisin to approve exact passages.

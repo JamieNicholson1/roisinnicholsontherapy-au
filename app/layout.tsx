@@ -25,8 +25,8 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: 'Still Held | Baby Loss Therapy Australia',
-    template: '%s | Still Held',
+    default: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
+    template: '%s | Roisin Nicholson Therapy',
   },
   description: siteConfig.description,
   keywords: [
@@ -46,13 +46,13 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_AU',
     url: siteConfig.url,
-    siteName: 'Still Held',
-    title: 'Still Held | Baby Loss Therapy Australia',
+    siteName: "Roisin Nicholson Therapy",
+    title: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
     description: siteConfig.description,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Still Held | Baby Loss Therapy Australia',
+    title: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
     description: siteConfig.description,
   },
   robots: {
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#9D6B5E',
+  themeColor: '#6B7F5E',
 }
 
 const structuredData = {
@@ -71,8 +71,8 @@ const structuredData = {
     {
       '@type': 'ProfessionalService',
       '@id': `${siteConfig.url}/#organization`,
-      name: 'Still Held',
-      alternateName: 'Still Held Baby Loss Therapy',
+      name: "Roisin Nicholson Therapy",
+      alternateName: "Roisin Nicholson — Baby Loss Therapist Australia",
       description: siteConfig.description,
       url: siteConfig.url,
       email: siteConfig.email,
@@ -90,7 +90,30 @@ const structuredData = {
       name: 'Roisin Nicholson',
       jobTitle: 'Person-Centred Psychotherapist',
       description:
-        'BACP accredited (UK) person-centred psychotherapist specialising in baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia.',
+        'BACP accredited (UK) person-centred psychotherapist specialising in baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
+      alumniOf: {
+        '@type': 'CollegeOrUniversity',
+        name: 'University of Nottingham',
+      },
+      hasCredential: [
+        {
+          '@type': 'EducationalOccupationalCredential',
+          name: 'MA in Person-Centred Experiential Counselling & Psychotherapy Practice',
+          educationalLevel: 'Postgraduate',
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          name: 'BACP Accredited Psychotherapist (UK)',
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          name: 'Foundation for Infant Loss — Pregnancy & Infant Loss Training',
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          name: 'Certified Rainbow Baby Specialist — Foundation for Infant Loss',
+        },
+      ],
       knowsAbout: [
         'Baby loss',
         'Miscarriage',

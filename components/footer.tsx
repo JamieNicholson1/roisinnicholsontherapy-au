@@ -3,7 +3,7 @@ import { siteConfig, serviceLinks, crisisResources } from "@/lib/constants"
 
 export function Footer() {
   return (
-    <footer className="bg-[#3E3431] pt-16 pb-8">
+    <footer className="bg-[#3B3329] pt-16 pb-8">
       <div className="mx-auto max-w-6xl px-6">
         {/* Crisis disclaimer */}
         <div className="bg-white/5 rounded-lg p-5 mb-12 border border-white/10">
@@ -27,7 +27,7 @@ export function Footer() {
           <div>
             <div className="mb-4">
               <p className="font-heading text-xl text-white leading-tight">
-                Still Held
+                Roisin Nicholson
               </p>
               <p className="font-body text-[10px] text-white/40 tracking-[0.2em] uppercase">
                 Baby Loss Therapy
@@ -35,8 +35,8 @@ export function Footer() {
             </div>
             <p className="font-body text-sm text-white/50 leading-relaxed">
               Online therapy across Australia for parents who have experienced
-              baby loss, with Roisin Nicholson — a therapist who has lived it.
-              You are still held.
+              baby loss and those pregnant again after loss. A safe space where
+              none of your feelings are too much.
             </p>
           </div>
 
@@ -143,8 +143,8 @@ export function Footer() {
             </a>
           </div>
           <p className="font-body text-xs text-white/30 text-center sm:text-right">
-            Still Held · Perth, Western Australia · Services provided under
-            Australian law.
+            Roisin Nicholson Therapy · Perth, Western Australia · Services
+            provided under Australian law.
           </p>
         </div>
       </div>

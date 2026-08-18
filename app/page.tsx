@@ -3,6 +3,7 @@ import Link from "next/link"
 import { Heart, Baby, Shield } from "lucide-react"
 import { ServiceCard } from "@/components/service-card"
 import { CTASection } from "@/components/cta-section"
+import { Testimonials } from "@/components/testimonials"
 import { InstagramIcon } from "@/components/icons"
 import { siteConfig } from "@/lib/constants"
 
@@ -26,7 +27,8 @@ export default function Home() {
           <div className="max-w-2xl">
             {/* Brand line */}
             <p className="font-heading italic text-lg md:text-xl text-primary mb-6 leading-relaxed">
-              Your baby. Your grief. Your love. All of it &mdash; still held.
+              &ldquo;It&apos;s possible to feel both grief and hope at once.
+              I&apos;m here to help you hold both.&rdquo;
             </p>
 
             {/* Main heading */}
@@ -92,7 +94,7 @@ export default function Home() {
               { label: "BACP Accredited (UK)", sublabel: "Psychotherapist" },
               { label: "Lived Experience", sublabel: "Baby Loss & PAL" },
               { label: "Online Australia-Wide", sublabel: "From Your Safe Space" },
-              { label: "8+ Years", sublabel: "Therapeutic Practice" },
+              { label: "2,000+ Client Hours", sublabel: "7 Years Qualified" },
             ].map((item) => (
               <div
                 key={item.label}
@@ -167,9 +169,9 @@ export default function Home() {
               <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-lg">
                 <Image
                   src="/images/roisin-portrait.jpg"
-                  alt="Roisin Nicholson — Baby Loss Therapist, Still Held"
+                  alt="Roisin Nicholson — Baby Loss Therapist"
                   fill
-                  className="object-cover"
+                  className="object-cover object-[center_30%]"
                 />
               </div>
             </div>
@@ -225,6 +227,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonials */}
+      <Testimonials />
+
       {/* Quote break */}
       <section className="py-20 md:py-28">
         <div className="mx-auto max-w-3xl px-6 text-center">
@@ -235,7 +240,7 @@ export default function Home() {
             alone.&rdquo;
           </blockquote>
           <p className="font-heading italic text-lg text-primary mt-6">
-            &mdash; You are still held.
+            &mdash; I&apos;m here to help you hold it.
           </p>
           <div className="w-12 h-px bg-accent mx-auto mt-8" />
         </div>

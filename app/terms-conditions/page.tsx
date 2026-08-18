@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/constants"
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Terms & Conditions for Still Held, including therapy services, the Grief Support Course, and use of this website.",
+    "Terms & Conditions for Roisin Nicholson Therapy, including therapy services, the Grief Support Course, and use of this website.",
 }
 
 export default function TermsConditionsPage() {
@@ -89,7 +89,7 @@ export default function TermsConditionsPage() {
                   <p className="font-body text-sm text-muted-foreground leading-relaxed">
                     All content on this website — including text, images, design,
                     logos and course materials — is the intellectual property of
-                    Still Held unless otherwise stated. You may not
+                    Roisin Nicholson Therapy unless otherwise stated. You may not
                     reproduce, distribute or use any content without prior
                     written consent.
                   </p>

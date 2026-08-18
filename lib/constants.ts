@@ -1,14 +1,14 @@
 export const siteConfig = {
-  name: "Still Held",
+  name: "Roisin Nicholson Therapy",
   tagline: "Baby Loss Therapy Australia",
   description:
-    "Online baby loss therapy across Australia with Roisin Nicholson — a therapist who has lived it. Support for miscarriage, stillbirth and pregnancy after loss. You are still held.",
-  email: "hello@stillheld.com.au",
+    "Online baby loss therapy across Australia with Roisin Nicholson — a therapist who has lived it. Support for miscarriage, stillbirth and pregnancy after loss. A safe space where none of your feelings are too much.",
+  email: "info@roisinnicholsontherapy.com.au",
   instagram: "https://www.instagram.com/roisinnicholson.therapy",
   instagramHandle: "@roisinnicholson.therapy",
   griefCourse:
     "https://life-after-baby-loss-a-safe-space-to-land.teachery.co/payment",
-  url: "https://www.stillheld.com.au",
+  url: "https://www.roisinnicholsontherapy.com.au",
   waitlistFull: false,
 }
 

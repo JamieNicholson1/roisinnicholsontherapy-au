@@ -1,13 +1,14 @@
 import type { Metadata } from "next"
 import Image from "next/image"
 import { CTASection } from "@/components/cta-section"
+import { PressSection } from "@/components/press-section"
 import { InstagramIcon } from "@/components/icons"
 import { siteConfig } from "@/lib/constants"
 
 export const metadata: Metadata = {
   title: "About Roisin — Baby Loss Therapist",
   description:
-    "Meet Roisin Nicholson — a BACP accredited (UK) person-centred psychotherapist specialising in baby loss and pregnancy after loss, now based in Perth, Australia. A bereaved mum with 8 years of therapeutic practice.",
+    "Meet Roisin Nicholson — a BACP accredited (UK) person-centred psychotherapist specialising in baby loss and pregnancy after loss, now based in Perth, Australia. A bereaved mum with 2,000+ client hours.",
   alternates: { canonical: "/about" },
 }
 
@@ -39,14 +40,13 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div>
               <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
-                Welcome to Still Held
+                Welcome to My Space
               </h2>
               <div className="space-y-5">
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  I named this practice Still Held because it&apos;s the truth
-                  at the heart of everything I do: your baby is still yours,
-                  your love is still real, and you deserve to be held through
-                  all of it.
+                  At the heart of everything I do is a simple truth: your baby
+                  is still yours, your love is still real, and you deserve to
+                  be held through all of it.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   This is a space where none of your feelings are too much, too
@@ -62,7 +62,7 @@ export default function AboutPage() {
                 src="/images/roisin-portrait.jpg"
                 alt="Roisin Nicholson — Person-centred Psychotherapist"
                 fill
-                className="object-cover"
+                className="object-cover object-[center_30%]"
               />
             </div>
           </div>
@@ -76,9 +76,9 @@ export default function AboutPage() {
             <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg md:order-first">
               <Image
                 src="/images/roisin-outdoor.jpg"
-                alt="Roisin outdoors in nature"
+                alt="Roisin outdoors in the golden evening light"
                 fill
-                className="object-cover"
+                className="object-cover object-[center_35%]"
               />
             </div>
             <div>
@@ -187,13 +187,14 @@ export default function AboutPage() {
             </h2>
             <div className="grid sm:grid-cols-2 gap-6 text-left">
               {[
-                "8 years of therapeutic experience",
-                "Accredited member of BACP (UK)",
-                "Australian registration with ACA and PACFA underway",
-                "MA in Person-Centred Experiential Counselling",
-                "Foundation for Infant Loss certified",
-                "Background in schools, youth groups and charity sector",
-                "Experience supporting survivors of sexual violence",
+                "MA in Person-Centred Experiential Counselling & Psychotherapy Practice — University of Nottingham (2019)",
+                "BACP Accredited psychotherapist (UK) since 2021",
+                "7 years as a qualified counsellor — 2,000+ client hours",
+                "Foundation for Infant Loss — Pregnancy & Infant Loss Training (2024)",
+                "Certified Rainbow Baby Specialist — Foundation for Infant Loss (2024)",
+                "EMDR training in progress — EMDR Academy (completing 2026)",
+                "PACFA registration in progress (VETASSESS qualification assessment approved)",
+                "Background in schools, youth groups and charity sector, including supporting survivors of sexual violence",
               ].map((item) => (
                 <div key={item} className="flex items-start gap-3">
                   <div className="mt-1.5 h-2 w-2 rounded-full bg-primary shrink-0" />
@@ -206,6 +207,9 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* Press */}
+      <PressSection />
 
       {/* Outside of Work */}
       <section className="py-16 md:py-24">

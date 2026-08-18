@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/constants"
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for Still Held. How we collect, use and protect your personal data in compliance with the Privacy Act 1988 (Cth).",
+    "Privacy Policy for Roisin Nicholson Therapy. How we collect, use and protect your personal data in compliance with the Privacy Act 1988 (Cth).",
 }
 
 export default function PrivacyPolicyPage() {
@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
               </h2>
               <div className="space-y-4">
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                  Still Held (&ldquo;we,&rdquo; &ldquo;us,&rdquo;
+                  Roisin Nicholson Therapy (&ldquo;we,&rdquo; &ldquo;us,&rdquo;
                   or &ldquo;our&rdquo;) is committed to protecting your privacy
                   and personal data. This Privacy Policy explains how we collect,
                   use, store and protect your information when you visit our
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <div className="bg-secondary rounded-lg p-5 border border-border/40">
                   <p className="font-body text-sm text-foreground leading-relaxed">
-                    <strong>Still Held</strong>
+                    <strong>Roisin Nicholson Therapy</strong>
                     <br />
                     Email:{" "}
                     <a

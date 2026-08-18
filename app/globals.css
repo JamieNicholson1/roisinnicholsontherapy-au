@@ -4,27 +4,27 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Still Held brand — warm clay, cream, eucalyptus */
-  --primary: #9D6B5E;
-  --primary-dark: #82564B;
-  --background: #FBF8F5;
-  --foreground: #3E3431;
+  /* Roisin Nicholson Therapy brand — sage, cream, warm gold */
+  --primary: #6B7F5E;
+  --primary-dark: #566A4C;
+  --background: #FAF8F5;
+  --foreground: #3B3329;
   --card: #FFFFFF;
-  --card-foreground: #3E3431;
+  --card-foreground: #3B3329;
   --popover: #FFFFFF;
-  --popover-foreground: #3E3431;
+  --popover-foreground: #3B3329;
   --primary-foreground: #FFFFFF;
-  --secondary: #F3EDE7;
-  --secondary-foreground: #3E3431;
-  --muted: #F3EDE7;
-  --muted-foreground: #7E716B;
-  --accent: #8FA08B;
-  --accent-foreground: #3E3431;
+  --secondary: #F0EBE3;
+  --secondary-foreground: #3B3329;
+  --muted: #F0EBE3;
+  --muted-foreground: #7D7168;
+  --accent: #C4A67D;
+  --accent-foreground: #3B3329;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: #E9DFD7;
-  --input: #E9DFD7;
-  --ring: #9D6B5E;
+  --border: #E5DDD3;
+  --input: #E5DDD3;
+  --ring: #6B7F5E;
   --radius: 0.5rem;
 }
 

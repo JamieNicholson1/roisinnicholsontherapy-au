@@ -5,7 +5,7 @@ import { CheckIcon } from "@/components/icons"
 export const metadata: Metadata = {
   title: "Pricing — Online Baby Loss Therapy",
   description:
-    "Transparent pricing for online baby loss therapy and pregnancy after loss counselling across Australia with Still Held.",
+    "Transparent pricing for online baby loss therapy and pregnancy after loss counselling across Australia with Roisin Nicholson Therapy.",
   alternates: { canonical: "/pricing" },
 }
 

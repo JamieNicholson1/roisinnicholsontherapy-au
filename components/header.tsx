@@ -51,7 +51,7 @@ export function Header() {
         <Link href="/" className="flex items-center gap-3 group">
           <div className="flex flex-col">
             <span className="font-heading text-xl md:text-2xl tracking-tight text-foreground leading-tight">
-              Still Held
+              Roisin Nicholson
             </span>
             <span className="font-body text-[10px] text-muted-foreground tracking-[0.2em] uppercase">
               Baby Loss Therapy

@@ -56,7 +56,7 @@ export function CTASection({
             </p>
             <Link
               href="/grief-course"
-              className="inline-flex items-center justify-center rounded-sm bg-white px-10 py-4 font-body text-sm font-semibold text-[#3E3431] hover:bg-white/90 transition-all duration-200 hover:shadow-xl"
+              className="inline-flex items-center justify-center rounded-sm bg-white px-10 py-4 font-body text-sm font-semibold text-[#3B3329] hover:bg-white/90 transition-all duration-200 hover:shadow-xl"
             >
               Explore the Grief Support Course
             </Link>
