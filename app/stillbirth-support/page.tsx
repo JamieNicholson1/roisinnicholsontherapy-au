@@ -90,7 +90,7 @@ export default function StillbirthSupportPage() {
 
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               Stillbirth Support
@@ -110,7 +110,7 @@ export default function StillbirthSupportPage() {
 
       {/* Understanding */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
               A Grief the World Struggles to Hold
@@ -158,7 +158,7 @@ export default function StillbirthSupportPage() {
 
       {/* How therapy helps */}
       <section className="py-20 md:py-28 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8 text-center">
               How I Can Support You
@@ -201,7 +201,7 @@ export default function StillbirthSupportPage() {
 
       {/* FAQ */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-12 text-center">
               Questions You Might Have

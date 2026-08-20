@@ -12,7 +12,7 @@ export default function Home() {
     <>
       {/* Hero Section */}
       <section className="relative min-h-[100svh] flex items-center pt-28 bg-gradient-to-b from-secondary/60 to-background">
-        <div className="relative z-10 mx-auto max-w-6xl px-6 py-16 md:py-24 w-full grid md:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
+        <div className="relative z-10 mx-auto max-w-7xl px-6 py-16 md:py-24 w-full grid md:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
           <div className="max-w-2xl">
             {/* Brand line */}
             <p className="font-heading italic text-lg md:text-xl text-primary mb-6 leading-relaxed">
@@ -87,7 +87,7 @@ export default function Home() {
 
       {/* Trust indicators */}
       <section className="py-12 md:py-16 border-y border-border/30">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             {[
               { label: "BACP Accredited (UK)", sublabel: "Psychotherapist" },
@@ -118,7 +118,7 @@ export default function Home() {
 
       {/* Services Section */}
       <section className="py-24 md:py-32">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="text-center mb-4">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-2">
               How I Can Support You
@@ -161,7 +161,7 @@ export default function Home() {
 
       {/* About preview section */}
       <section className="py-24 md:py-32 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Image column */}
             <div className="relative">

@@ -31,7 +31,7 @@ const pressItems = [
 export function PressSection() {
   return (
     <section className="py-16 md:py-24">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-3">

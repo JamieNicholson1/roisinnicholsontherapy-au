@@ -46,7 +46,7 @@ export function Header() {
           : "bg-background/80 backdrop-blur-sm"
       }`}
     >
-      <div className="mx-auto max-w-6xl flex items-center justify-between px-6 py-4 lg:py-5">
+      <div className="mx-auto max-w-7xl flex items-center justify-between px-6 py-4 lg:py-5">
         {/* Logo / Home link */}
         <Link href="/" className="flex items-center gap-3 group">
           <div className="flex flex-col">

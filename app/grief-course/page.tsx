@@ -16,7 +16,7 @@ export default function GriefCoursePage() {
         <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-white/[0.03] -translate-y-1/2 translate-x-1/3" />
         <div className="absolute bottom-0 left-0 w-80 h-80 rounded-full bg-white/[0.03] translate-y-1/2 -translate-x-1/3" />
 
-        <div className="relative mx-auto max-w-6xl px-6">
+        <div className="relative mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-white/60 uppercase mb-4">
               Grief Support Course — Now Live
@@ -51,7 +51,7 @@ export default function GriefCoursePage() {
 
       {/* Social proof / trust strip */}
       <section className="py-10 md:py-12 border-b border-border/30 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             {[
               { label: "Created by", sublabel: "A Therapist Who Gets It" },
@@ -82,7 +82,7 @@ export default function GriefCoursePage() {
 
       {/* The problem — empathy-led */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
               If Any of This Feels Familiar&hellip;
@@ -120,7 +120,7 @@ export default function GriefCoursePage() {
 
       {/* What you get — the offer */}
       <section id="what-you-get" className="py-20 md:py-28 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-12">
               <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
@@ -261,7 +261,7 @@ export default function GriefCoursePage() {
 
       {/* Who it's for */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-4 text-center">
               Who Is This Course For?
@@ -311,7 +311,7 @@ export default function GriefCoursePage() {
 
       {/* What you'll walk away with */}
       <section className="py-20 md:py-28 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-12">
               What You&apos;ll Walk Away With
@@ -350,7 +350,7 @@ export default function GriefCoursePage() {
 
       {/* Why this course — from Roisin */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-2xl mx-auto">
             <div className="bg-card rounded-lg p-8 md:p-12 border border-border/40 text-center">
               <div className="w-12 h-px bg-accent mx-auto mb-8" />
@@ -375,7 +375,7 @@ export default function GriefCoursePage() {
         <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-white/[0.03] -translate-y-1/2 translate-x-1/2" />
         <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-white/[0.03] translate-y-1/2 -translate-x-1/2" />
 
-        <div className="relative mx-auto max-w-6xl px-6">
+        <div className="relative mx-auto max-w-7xl px-6">
           <div className="max-w-2xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.2em] text-white/60 uppercase mb-4">
               Don&apos;t wait any longer

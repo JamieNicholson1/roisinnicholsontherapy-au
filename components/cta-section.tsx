@@ -27,7 +27,7 @@ export function CTASection({
       <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-white/[0.03] -translate-y-1/2 translate-x-1/2" />
       <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-white/[0.03] translate-y-1/2 -translate-x-1/2" />
 
-      <div className="relative mx-auto max-w-6xl px-6">
+      <div className="relative mx-auto max-w-7xl px-6">
         <div className="max-w-xl mx-auto text-center mb-10">
           <h2
             className={`font-heading text-white leading-tight text-balance mb-4 ${

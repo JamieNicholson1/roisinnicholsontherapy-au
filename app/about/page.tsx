@@ -17,7 +17,7 @@ export default function AboutPage() {
     <>
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               About Me
@@ -36,7 +36,7 @@ export default function AboutPage() {
 
       {/* Introduction - Image Right */}
       <section className="py-16 md:py-24">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div>
               <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
@@ -71,7 +71,7 @@ export default function AboutPage() {
 
       {/* Personal Story - Image Left */}
       <section className="py-16 md:py-24 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg md:order-first">
               <Image
@@ -119,7 +119,7 @@ export default function AboutPage() {
 
       {/* My Approach */}
       <section className="py-16 md:py-24">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8 text-center">
               My Approach
@@ -180,7 +180,7 @@ export default function AboutPage() {
 
       {/* Credentials */}
       <section className="py-16 md:py-24 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-12">
               My Credentials
@@ -213,7 +213,7 @@ export default function AboutPage() {
 
       {/* Outside of Work */}
       <section className="py-16 md:py-24">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div>
               <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
@@ -253,7 +253,7 @@ export default function AboutPage() {
 
       {/* Let's Connect + Important Notice */}
       <section className="py-16 md:py-24 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20">
             {/* Let's Connect */}
             <div>

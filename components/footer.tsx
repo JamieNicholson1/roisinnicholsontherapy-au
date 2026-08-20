@@ -4,7 +4,7 @@ import { siteConfig, serviceLinks, crisisResources } from "@/lib/constants"
 export function Footer() {
   return (
     <footer className="bg-[#3B3329] pt-16 pb-8">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-7xl px-6">
         {/* Crisis disclaimer */}
         <div className="bg-white/5 rounded-lg p-5 mb-12 border border-white/10">
           <p className="font-body text-sm text-white/70 leading-relaxed text-center mb-3">

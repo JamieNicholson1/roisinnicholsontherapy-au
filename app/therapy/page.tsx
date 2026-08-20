@@ -16,7 +16,7 @@ export default function TherapyPage() {
     <>
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               Therapy Services
@@ -46,7 +46,7 @@ export default function TherapyPage() {
 
       {/* Understanding You */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
               I Understand What You&apos;re Going Through
@@ -94,7 +94,7 @@ export default function TherapyPage() {
 
       {/* How I Help */}
       <section className="py-20 md:py-28 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8 text-center">
               How I Can Help
@@ -141,7 +141,7 @@ export default function TherapyPage() {
 
       {/* FAQ-style sections */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-12 text-center">
               You Might Be Wondering&hellip;
@@ -188,8 +188,8 @@ export default function TherapyPage() {
 
       {/* About Online Therapy */}
       <section className="py-20 md:py-28 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
-          <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center max-w-6xl mx-auto">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center max-w-7xl mx-auto">
             {/* Image */}
             <div className="relative rounded-lg overflow-hidden aspect-square shadow-lg">
               <Image

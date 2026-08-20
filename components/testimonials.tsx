@@ -30,7 +30,7 @@ export function Testimonials({
 }: TestimonialsProps) {
   return (
     <section className="py-20 md:py-28 bg-secondary">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-7xl px-6">
         <div className="text-center mb-12">
           <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-3">
             Client Experiences

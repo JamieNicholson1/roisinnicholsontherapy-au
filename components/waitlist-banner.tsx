@@ -10,7 +10,7 @@ export function WaitlistBanner() {
 
   return (
     <div className="fixed top-0 left-0 right-0 z-[60] bg-primary/10 backdrop-blur-sm border-b border-primary/20">
-      <div className="mx-auto max-w-6xl px-6 py-2.5 flex items-center justify-center gap-4">
+      <div className="mx-auto max-w-7xl px-6 py-2.5 flex items-center justify-center gap-4">
         <p className="font-body text-xs md:text-sm text-foreground text-center">
           Now welcoming clients across Australia &mdash;{" "}
           <a

@@ -14,7 +14,7 @@ export default function PricingPage() {
     <>
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               Pricing
@@ -32,7 +32,7 @@ export default function PricingPage() {
 
       {/* Pricing card */}
       <section className="py-16 md:py-24">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-lg mx-auto">
             <div className="bg-card rounded-lg border border-border/40 p-8 md:p-10 flex flex-col">
               <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-3">
@@ -104,7 +104,7 @@ export default function PricingPage() {
 
       {/* What's included & policies */}
       <section className="py-16 md:py-24 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-10 text-center">
               Good to Know

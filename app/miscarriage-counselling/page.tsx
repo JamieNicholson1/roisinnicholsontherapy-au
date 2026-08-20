@@ -91,7 +91,7 @@ export default function MiscarriageCounsellingPage() {
 
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               Miscarriage Counselling
@@ -111,7 +111,7 @@ export default function MiscarriageCounsellingPage() {
 
       {/* Understanding */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
               The Grief Nobody Prepares You For
@@ -159,7 +159,7 @@ export default function MiscarriageCounsellingPage() {
 
       {/* How therapy helps */}
       <section className="py-20 md:py-28 bg-secondary">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8 text-center">
               How Counselling Can Help After Miscarriage
@@ -208,7 +208,7 @@ export default function MiscarriageCounsellingPage() {
 
       {/* FAQ */}
       <section className="py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-12 text-center">
               Questions You Might Have
