@@ -11,19 +11,8 @@ export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-[100svh] flex items-center pt-28">
-        <div className="absolute inset-0 z-0">
-          <Image
-            src="/images/hero-bg.jpg"
-            alt=""
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-background/80" />
-        </div>
-
-        <div className="relative z-10 mx-auto max-w-6xl px-6 py-24 md:py-32 w-full">
+      <section className="relative min-h-[100svh] flex items-center pt-28 bg-gradient-to-b from-secondary/60 to-background">
+        <div className="relative z-10 mx-auto max-w-6xl px-6 py-16 md:py-24 w-full grid md:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
           <div className="max-w-2xl">
             {/* Brand line */}
             <p className="font-heading italic text-lg md:text-xl text-primary mb-6 leading-relaxed">
@@ -82,6 +71,16 @@ export default function Home() {
                 Follow {siteConfig.instagramHandle} for supportive content and resources
               </a>
             </div>
+          </div>
+
+          <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl max-w-md w-full mx-auto md:max-w-none">
+            <Image
+              src="/images/roisin-hero.jpg"
+              alt="Roisin Nicholson, baby loss therapist, sitting outdoors in warm evening light in Australia"
+              fill
+              className="object-cover object-[center_25%]"
+              priority
+            />
           </div>
         </div>
       </section>

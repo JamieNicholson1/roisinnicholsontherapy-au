@@ -241,8 +241,8 @@ export default function AboutPage() {
             </div>
             <div className="relative rounded-lg overflow-hidden aspect-square shadow-lg">
               <Image
-                src="/images/roisin-lifestyle.jpg"
-                alt="Roisin outdoors with family"
+                src="/images/roisin-relaxed.jpg"
+                alt="Roisin relaxing outdoors in the Australian evening light"
                 fill
                 className="object-cover"
               />

@@ -193,8 +193,8 @@ export default function TherapyPage() {
             {/* Image */}
             <div className="relative rounded-lg overflow-hidden aspect-square shadow-lg">
               <Image
-                src="/images/roisin-therapy.jpg"
-                alt="Roisin in her online therapy setting — comfortable, approachable and ready to listen"
+                src="/images/roisin-warm.jpg"
+                alt="Roisin Nicholson — comfortable, approachable and ready to listen"
                 fill
                 className="object-cover"
               />
