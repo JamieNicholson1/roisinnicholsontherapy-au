@@ -16,7 +16,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero + Introduction - Image Right */}
-      <section className="pt-36 pb-16 md:pt-44 md:pb-24">
+      <section className="pt-28 pb-16 md:pt-32 md:pb-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div>
