@@ -201,8 +201,8 @@ export default function Home() {
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   I&apos;m a person-centred psychotherapist (MBACP Accred, UK)
-                  specialising in baby loss and pregnancy after loss, now based
-                  in Perth and working online with parents across Australia.
+                  specialising in baby loss and pregnancy after loss, working
+                  online with parents across Australia.
                 </p>
               </div>
 

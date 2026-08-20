@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/constants"
 export const metadata: Metadata = {
   title: "About Roisin — Baby Loss Therapist",
   description:
-    "Meet Roisin Nicholson — a BACP accredited (UK) person-centred psychotherapist specialising in baby loss and pregnancy after loss, now based in Perth, Australia. A bereaved mum with 2,000+ client hours.",
+    "Meet Roisin Nicholson — a BACP accredited (UK) person-centred psychotherapist specialising in baby loss and pregnancy after loss, working online across Australia. A bereaved mum with 2,000+ client hours.",
   alternates: { canonical: "/about" },
 }
 
@@ -16,7 +16,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="pt-36 pb-16 md:pt-44 md:pb-20">
+      <section className="pt-36 pb-10 md:pt-44 md:pb-12">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
@@ -27,15 +27,15 @@ export default function AboutPage() {
             </h1>
             <p className="font-body text-lg text-muted-foreground leading-relaxed">
               Person-centred psychotherapist (MBACP Accred, UK) specialising in
-              baby loss and pregnancy after loss &mdash; now based in Perth,
-              working online with parents across Australia.
+              baby loss and pregnancy after loss &mdash; working online with
+              parents across Australia.
             </p>
           </div>
         </div>
       </section>
 
       {/* Introduction - Image Right */}
-      <section className="py-16 md:py-24">
+      <section className="pb-16 md:pb-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div>
@@ -105,11 +105,10 @@ export default function AboutPage() {
                   understand in my bones.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  Originally from Ireland and having practised in the UK for
-                  many years, my family and I now call Perth, Western Australia
-                  home. Bringing this work to Australian parents &mdash; in a
-                  country where I know how isolating loss can feel when
-                  you&apos;re far from family &mdash; means everything to me.
+                  Originally from Ireland, my family and I call Australia home.
+                  I know how isolating loss can feel when you&apos;re far from
+                  family, and walking alongside parents across Australia in this
+                  work means everything to me.
                 </p>
               </div>
             </div>
