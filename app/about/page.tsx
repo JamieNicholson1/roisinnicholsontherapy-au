@@ -15,31 +15,23 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="pt-36 pb-10 md:pt-44 md:pb-12">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="max-w-3xl">
-            <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
-              About Me
-            </p>
-            <h1 className="font-heading text-4xl md:text-5xl text-foreground leading-tight mb-6">
-              Hi, I&apos;m R&oacute;is&iacute;n (Row-sheen) 🫶
-            </h1>
-            <p className="font-body text-lg text-muted-foreground leading-relaxed">
-              Person-centred psychotherapist (MBACP Accred, UK) specialising in
-              baby loss and pregnancy after loss &mdash; working online with
-              parents across Australia.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Introduction - Image Right */}
-      <section className="pb-16 md:pb-24">
+      {/* Hero + Introduction - Image Right */}
+      <section className="pt-36 pb-16 md:pt-44 md:pb-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div>
-              <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
+              <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
+                About Me
+              </p>
+              <h1 className="font-heading text-4xl md:text-5xl text-foreground leading-tight mb-6">
+                Hi, I&apos;m R&oacute;is&iacute;n (Row-sheen) 🫶
+              </h1>
+              <p className="font-body text-lg text-muted-foreground leading-relaxed mb-10">
+                Person-centred psychotherapist (MBACP Accred, UK) specialising
+                in baby loss and pregnancy after loss &mdash; working online
+                with parents across Australia.
+              </p>
+              <h2 className="font-heading text-2xl md:text-3xl text-foreground leading-tight mb-6">
                 Welcome to My Space
               </h2>
               <div className="space-y-5">
@@ -62,6 +54,7 @@ export default function AboutPage() {
                 src="/images/roisin-portrait.jpg"
                 alt="Roisin Nicholson — Person-centred Psychotherapist"
                 fill
+                priority
                 className="object-cover object-[center_30%]"
               />
             </div>
