@@ -17,7 +17,7 @@ export default function TherapyPage() {
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20 bg-secondary">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               Therapy Services
             </p>
@@ -29,7 +29,7 @@ export default function TherapyPage() {
               know that grief after baby loss is unlike anything else. I offer
               compassionate, experienced support online across Australia.
             </p>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-3 justify-center">
               {serviceLinks.map((link) => (
                 <Link
                   key={link.href}
@@ -48,7 +48,7 @@ export default function TherapyPage() {
       <section className="py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto">
-            <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8">
+            <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-8 text-center">
               I Understand What You&apos;re Going Through
             </h2>
             <div className="space-y-5 mb-10">

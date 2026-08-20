@@ -17,19 +17,19 @@ export default function GriefCoursePage() {
         <div className="absolute bottom-0 left-0 w-80 h-80 rounded-full bg-white/[0.03] translate-y-1/2 -translate-x-1/3" />
 
         <div className="relative mx-auto max-w-7xl px-6">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.2em] text-white/60 uppercase mb-4">
               Grief Support Course — Now Live
             </p>
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white leading-[1.1] mb-6">
               You Don&apos;t Have to Navigate This Grief Alone
             </h1>
-            <p className="font-body text-lg md:text-xl text-white/80 leading-relaxed mb-8 max-w-2xl">
+            <p className="font-body text-lg md:text-xl text-white/80 leading-relaxed mb-8 max-w-2xl mx-auto">
               A gentle, guided course designed specifically for parents grieving
               the loss of a baby. Created by a therapist who has walked this
               path herself.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href={siteConfig.griefCourse}
                 target="_blank"

@@ -92,7 +92,7 @@ export default function PregnancyAfterLossPage() {
       {/* Hero */}
       <section className="pt-36 pb-16 md:pt-44 md:pb-20 bg-secondary">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
               Pregnancy After Loss
             </p>
