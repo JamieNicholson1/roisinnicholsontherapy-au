@@ -49,7 +49,7 @@ export default function AboutPage() {
                 </p>
               </div>
             </div>
-            <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg">
+            <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg w-full mx-auto max-w-md lg:max-w-[26rem]">
               <Image
                 src="/images/roisin-portrait.jpg"
                 alt="Roisin Nicholson — Person-centred Psychotherapist"
@@ -66,7 +66,7 @@ export default function AboutPage() {
       <section className="py-16 md:py-24 bg-secondary">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
-            <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg md:order-first">
+            <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg md:order-first w-full mx-auto max-w-md lg:max-w-[26rem]">
               <Image
                 src="/images/roisin-outdoor.jpg"
                 alt="Roisin outdoors in the golden evening light"
@@ -231,7 +231,7 @@ export default function AboutPage() {
                 ))}
               </ul>
             </div>
-            <div className="relative rounded-lg overflow-hidden aspect-square shadow-lg">
+            <div className="relative rounded-lg overflow-hidden aspect-square shadow-lg w-full mx-auto max-w-md lg:max-w-[26rem]">
               <Image
                 src="/images/roisin-relaxed.jpg"
                 alt="Roisin relaxing outdoors in the Australian evening light"
