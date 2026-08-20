@@ -73,7 +73,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl max-w-md w-full mx-auto md:max-w-none">
+          <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl w-full mx-auto max-w-md lg:max-w-[28rem]">
             <Image
               src="/images/roisin-hero.jpg"
               alt="Roisin Nicholson, baby loss therapist, sitting outdoors in warm evening light in Australia"
