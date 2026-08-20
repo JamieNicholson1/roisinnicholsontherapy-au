@@ -13,7 +13,7 @@ export default function PricingPage() {
   return (
     <>
       {/* Hero */}
-      <section className="pt-36 pb-16 md:pt-44 md:pb-20">
+      <section className="pt-36 pb-10 md:pt-44 md:pb-12">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4">
@@ -31,7 +31,7 @@ export default function PricingPage() {
       </section>
 
       {/* Pricing card */}
-      <section className="py-16 md:py-24">
+      <section className="pb-16 md:pb-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-lg mx-auto">
             <div className="bg-card rounded-lg border border-border/40 p-8 md:p-10 flex flex-col">
