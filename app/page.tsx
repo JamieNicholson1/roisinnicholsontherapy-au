@@ -14,12 +14,6 @@ export default function Home() {
       <section className="relative min-h-[100svh] flex items-center pt-28 bg-gradient-to-b from-secondary/60 to-background">
         <div className="relative z-10 mx-auto max-w-7xl px-6 py-16 md:py-24 w-full grid md:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
           <div className="max-w-2xl">
-            {/* Brand line */}
-            <p className="font-heading italic text-lg md:text-xl text-primary mb-6 leading-relaxed">
-              &ldquo;It&apos;s possible to feel both grief and hope at once.
-              I&apos;m here to help you hold both.&rdquo;
-            </p>
-
             {/* Main heading */}
             <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.15] text-foreground text-balance mb-6">
               Baby Loss Therapy in Australia,{" "}
@@ -73,15 +67,23 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl w-full mx-auto max-w-md lg:max-w-[28rem]">
-            <Image
-              src="/images/roisin-hero.jpg"
-              alt="Roisin Nicholson, baby loss therapist, sitting outdoors in warm evening light in Australia"
-              fill
-              className="object-cover object-[center_25%]"
-              priority
-            />
-          </div>
+          <figure className="w-full mx-auto max-w-md lg:max-w-[28rem]">
+            <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl">
+              <Image
+                src="/images/roisin-hero.jpg"
+                alt="Roisin Nicholson, baby loss therapist, sitting outdoors in warm evening light in Australia"
+                fill
+                className="object-cover object-[center_25%]"
+                priority
+              />
+            </div>
+            <figcaption className="mt-5 px-1">
+              <p className="font-heading italic text-base md:text-lg text-primary leading-relaxed text-center">
+                &ldquo;It&apos;s possible to feel both grief and hope at once.
+                I&apos;m here to help you hold both.&rdquo;
+              </p>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
