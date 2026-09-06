@@ -194,12 +194,6 @@ export default function Home() {
                   understand &mdash; I mean in my bones.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  The anxiety that spikes when your baby sleeps too quietly, the
-                  intrusive thoughts that ambush ordinary moments, the guilt
-                  that creeps in when grief resurfaces &mdash; I&apos;ve been
-                  there.
-                </p>
-                <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   I&apos;m a person-centred psychotherapist (MBACP Accred, UK)
                   specialising in baby loss and pregnancy after loss, working
                   online with parents across Australia.

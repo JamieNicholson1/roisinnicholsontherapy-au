@@ -43,9 +43,10 @@ export default function AboutPage() {
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   This is a space where none of your feelings are too much, too
                   complicated or too difficult to hold. Whether you&apos;re
-                  processing the loss of your baby, navigating the anxiety of
-                  pregnancy after loss, or struggling with the complexities of
-                  parenting after loss &mdash; I&apos;m here for you.
+                  processing the loss of your baby, navigating how
+                  relationships have changed after your loss or struggling
+                  with the complexities of pregnancy or parenting after loss
+                  &mdash; I&apos;m here for you.
                 </p>
               </div>
             </div>
@@ -68,10 +69,10 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg md:order-first w-full mx-auto max-w-md lg:max-w-[26rem]">
               <Image
-                src="/images/roisin-outdoor.jpg"
+                src="/images/roisin-warm.jpg"
                 alt="Roisin outdoors in the golden evening light"
                 fill
-                className="object-cover object-[center_35%]"
+                className="object-cover"
               />
             </div>
             <div>
@@ -81,21 +82,26 @@ export default function AboutPage() {
               <div className="space-y-5">
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   My first baby, my son Arlo, was stillborn. I later experienced
-                  a miscarriage. I now have two living children &mdash; my
-                  rainbow babies &mdash; and I parent them alongside the memory
-                  of the babies I lost. Arlo is part of our family, always.
+                  a miscarriage. I now have two living children, my rainbow
+                  babies, and I parent them alongside the memory of the babies I
+                  lost. Arlo is part of our family, always.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  I understand the pregnancy anxiety, the fear of every
-                  appointment, the difficulty bonding with a new baby when
-                  you&apos;re carrying grief for another. I know what it feels
-                  like when someone asks &ldquo;Is this your first?&rdquo; and
-                  you don&apos;t know how to answer.
+                  I understand the deep grief that others don&apos;t always
+                  understand. How triggering certain situations can be and how
+                  your life becomes &ldquo;before and after&rdquo; loss.
+                </p>
+                <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
+                  I have lived through pregnancy anxiety after loss, the fear of
+                  every appointment and scan, the difficulty bonding with a new
+                  baby when you&apos;re carrying grief for another. I know what
+                  it feels like when someone asks &ldquo;Is this your
+                  first?&rdquo; and you don&apos;t know how to answer.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   This lived experience, combined with my professional training,
                   means I don&apos;t just understand intellectually &mdash; I
-                  understand in my bones.
+                  understand this deep in my bones.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
                   Originally from Ireland, my family and I call Australia home.
@@ -236,7 +242,7 @@ export default function AboutPage() {
                 src="/images/roisin-relaxed.jpg"
                 alt="Roisin relaxing outdoors in the Australian evening light"
                 fill
-                className="object-cover"
+                className="object-cover object-[center_18%]"
               />
             </div>
           </div>
