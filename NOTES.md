@@ -16,13 +16,14 @@ Therapy** (Still Held was explored and dropped).
       plus `country:` and `support:` tags. Env vars set on Vercel production.
       Tested end-to-end on the live site. To segment AU signups in
       Mailchimp: Audience > Tags > `source:au-site`.
-- [ ] **Meta ads**: pixel live (dataset 28377680295215785), browser Lead event
-      firing with dedup eventId. TODO: (1) Roisin to generate the
-      *Conversions API* access token (Events Manager > dataset > Settings >
-      Conversions API > Generate token — NOT the Dataset Quality API one) and
-      set it as META_CAPI_TOKEN in Vercel; (2) update privacy policy to
-      disclose Meta Pixel; (3) note Meta restricts health-related targeting —
-      keep ad creative/events generic (Lead, PageView only).
+- [x] **Meta ads tracking** — DONE (Sep 2026): pixel live (dataset
+      28377680295215785), browser Lead event with dedup eventId, AND
+      Conversions API active (META_CAPI_TOKEN in Vercel production; verified
+      end-to-end via live signup — events_received:1). Note: Meta's Events
+      Manager tokens carry a misleading `read_ads_dataset_quality` scope but
+      CAN send events. Remaining: (1) update privacy policy to disclose Meta
+      Pixel; (2) Meta restricts health-related targeting — keep ad
+      creative/events generic (Lead, PageView only).
 - [ ] **UK site**: add reciprocal hreflang tags (`en-GB` self, `en-AU` ->
       www.roisinnicholsontherapy.com.au, `x-default` -> UK). The AU site
       already emits its half. Optionally tag UK-site signups
@@ -49,8 +50,8 @@ Therapy** (Still Held was explored and dropped).
 - [ ] **EMDR** — update About credential to "EMDR trained" after Sept 2026.
 - [x] **Press & podcasts** — DONE: Irish Times feature (Mar 2026) + two
       Healing After Infant Loss podcast episodes, linked on About page.
-- [ ] **Meta Pixel** — UK pixel removed from layout.tsx. Create a new pixel
-      for the AU site if running Meta ads.
+- [x] **Meta Pixel** — DONE: AU pixel 28377680295215785 live in layout via
+      components/meta-pixel.tsx, plus server-side CAPI in the waitlist route.
 - [ ] **OG image** — create a branded Open Graph image (1200x630) and add
       `images` to openGraph/twitter metadata in layout.tsx.
 - [ ] **Images** — new Perth golden-hour portraits installed (homepage/About).
