@@ -38,6 +38,9 @@ export function Footer() {
               baby loss and those pregnant again after loss. A safe space where
               none of your feelings are too much.
             </p>
+            <p className="font-body text-xs text-white/40 mt-4">
+              Mrs Roisin Nicholson, PACFA Reg. Clinical 33963
+            </p>
           </div>
 
           {/* Support */}
