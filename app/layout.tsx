@@ -96,7 +96,7 @@ const structuredData = {
       name: 'Roisin Nicholson',
       jobTitle: 'Person-Centred Psychotherapist',
       description:
-        'BACP accredited (UK) person-centred psychotherapist specialising in baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
+        'PACFA registered, BACP accredited (UK) person-centred psychotherapist specialising in baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
       alumniOf: {
         '@type': 'CollegeOrUniversity',
         name: 'University of Nottingham',
@@ -106,6 +106,10 @@ const structuredData = {
           '@type': 'EducationalOccupationalCredential',
           name: 'MA in Person-Centred Experiential Counselling & Psychotherapy Practice',
           educationalLevel: 'Postgraduate',
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          name: 'PACFA Registered Psychotherapist (Australia)',
         },
         {
           '@type': 'EducationalOccupationalCredential',

@@ -245,7 +245,7 @@ export default function PrivacyPolicyPage() {
                 <ul className="space-y-2 ml-4">
                   {[
                     "Waitlist data — retained until you are contacted and either begin therapy or ask to be removed",
-                    "Therapy records — retained for a minimum of 7 years after the end of the therapeutic relationship, in line with BACP and insurance requirements",
+                    "Therapy records — retained for a minimum of 7 years after the end of the therapeutic relationship, in line with PACFA and insurance requirements",
                     "Email correspondence — retained for as long as necessary for ongoing communication",
                     "Website analytics — anonymised data retained by Vercel in accordance with their data retention policy",
                   ].map((item) => (

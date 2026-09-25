@@ -92,7 +92,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             {[
-              { label: "BACP Accredited (UK)", sublabel: "Psychotherapist" },
+              { label: "PACFA Registered", sublabel: "Psychotherapist" },
               { label: "Lived Experience", sublabel: "Baby Loss & PAL" },
               { label: "Online Australia-Wide", sublabel: "From Your Safe Space" },
               { label: "2,000+ Client Hours", sublabel: "7 Years Qualified" },
@@ -194,7 +194,7 @@ export default function Home() {
                   understand &mdash; I mean in my bones.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  I&apos;m a person-centred psychotherapist (MBACP Accred, UK)
+                  I&apos;m a PACFA registered person-centred psychotherapist
                   specialising in baby loss and pregnancy after loss, working
                   online with parents across Australia.
                 </p>

@@ -362,7 +362,7 @@ export default function GriefCoursePage() {
                 compassion, honesty and real, practical help.&rdquo;
               </blockquote>
               <p className="font-body text-sm text-primary font-medium">
-                — Roisin Nicholson, MBACP (Accred)
+                — Roisin Nicholson, PACFA Registered, MBACP (Accred)
               </p>
               <div className="w-12 h-px bg-accent mx-auto mt-8" />
             </div>

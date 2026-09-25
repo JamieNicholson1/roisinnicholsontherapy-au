@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/constants"
 export const metadata: Metadata = {
   title: "About Roisin — Baby Loss Therapist",
   description:
-    "Meet Roisin Nicholson — a BACP accredited (UK) person-centred psychotherapist specialising in baby loss and pregnancy after loss, working online across Australia. A bereaved mum with 2,000+ client hours.",
+    "Meet Roisin Nicholson — a PACFA registered person-centred psychotherapist specialising in baby loss and pregnancy after loss, working online across Australia. A bereaved mum with 2,000+ client hours.",
   alternates: { canonical: "/about" },
 }
 
@@ -27,9 +27,9 @@ export default function AboutPage() {
                 Hi, I&apos;m R&oacute;is&iacute;n (Row-sheen) 🫶
               </h1>
               <p className="font-body text-lg text-muted-foreground leading-relaxed mb-10">
-                Person-centred psychotherapist (MBACP Accred, UK) specialising
-                in baby loss and pregnancy after loss &mdash; working online
-                with parents across Australia.
+              PACFA registered person-centred psychotherapist specialising in
+              baby loss and pregnancy after loss &mdash; working online with
+              parents across Australia.
               </p>
               <h2 className="font-heading text-2xl md:text-3xl text-foreground leading-tight mb-6">
                 Welcome to My Space
@@ -191,7 +191,7 @@ export default function AboutPage() {
                 "Foundation for Infant Loss — Pregnancy & Infant Loss Training (2024)",
                 "Certified Rainbow Baby Specialist — Foundation for Infant Loss (2024)",
                 "EMDR training in progress — EMDR Academy (completing 2026)",
-                "PACFA registration in progress (VETASSESS qualification assessment approved)",
+                "PACFA Registered — Psychotherapy and Counselling Federation of Australia",
                 "Background in schools, youth groups and charity sector, including supporting survivors of sexual violence",
               ].map((item) => (
                 <div key={item} className="flex items-start gap-3">

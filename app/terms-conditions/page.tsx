@@ -143,8 +143,8 @@ export default function TermsConditionsPage() {
                   </h2>
                   <div className="space-y-4">
                     <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                      Roisin Nicholson is a BACP Accredited person-centred
-                      psychotherapist. Therapy sessions are provided online via
+                      Roisin Nicholson is a PACFA registered, BACP Accredited
+                      (UK) person-centred psychotherapist. Therapy sessions are provided online via
                       secure video. By engaging in therapy, you acknowledge the
                       following:
                     </p>
@@ -175,7 +175,8 @@ export default function TermsConditionsPage() {
                   <div className="space-y-4">
                     <p className="font-body text-sm text-muted-foreground leading-relaxed">
                       Everything discussed in therapy is confidential and held in
-                      accordance with the BACP Ethical Framework. Confidentiality
+                      accordance with the PACFA Code of Ethics and the BACP
+                      Ethical Framework. Confidentiality
                       may only be broken in exceptional circumstances, including:
                     </p>
                     <ul className="space-y-2 ml-4">
@@ -264,22 +265,22 @@ export default function TermsConditionsPage() {
                         {siteConfig.email}
                       </a>
                       . If the matter cannot be resolved, you have the right to
-                      contact BACP:
+                      contact PACFA:
                     </p>
                     <div className="bg-secondary rounded-lg p-5 border border-border/40">
                       <p className="font-body text-sm text-foreground leading-relaxed">
                         <strong>
-                          British Association for Counselling and Psychotherapy
+                          Psychotherapy and Counselling Federation of Australia
                         </strong>
                         <br />
                         Website:{" "}
                         <a
-                          href="https://www.bacp.co.uk"
+                          href="https://pacfa.org.au"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-primary underline underline-offset-2"
                         >
-                          bacp.co.uk
+                          pacfa.org.au
                         </a>
                         <br />
                         Phone: 01455 883 300
