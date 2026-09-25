@@ -191,7 +191,7 @@ export default function AboutPage() {
                 "Foundation for Infant Loss — Pregnancy & Infant Loss Training (2024)",
                 "Certified Rainbow Baby Specialist — Foundation for Infant Loss (2024)",
                 "EMDR training in progress — EMDR Academy (completing 2026)",
-                "PACFA Registered — Psychotherapy and Counselling Federation of Australia",
+                "PACFA Reg. Clinical Counsellor — Psychotherapy and Counselling Federation of Australia",
                 "Background in schools, youth groups and charity sector, including supporting survivors of sexual violence",
               ].map((item) => (
                 <div key={item} className="flex items-start gap-3">

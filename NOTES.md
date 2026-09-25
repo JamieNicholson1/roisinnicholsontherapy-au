@@ -41,10 +41,11 @@ Therapy** (Still Held was explored and dropped).
 - [x] **Full qualifications list** — DONE: MA Nottingham 2019, BACP Accred
       2021, Foundation for Infant Loss 2024, Rainbow Baby Specialist 2024,
       EMDR completing Sept 2026, 7 yrs/2,000+ hrs. On About + JSON-LD.
-- [ ] **PACFA registration** — waiting on supervisor form, then application
-      goes in (VETASSESS qualification assessment already positive). ACA
-      status unclear — confirm with Roisin. Publish membership number when
-      it lands; update "in progress" wording on About.
+- [x] **PACFA registration** — DONE (Sep 2026): "PACFA Reg. Clinical
+      Counsellor" — exact designation used on legal pages, About, homepage
+      badge, JSON-LD, llms.txt. Next: publish membership number when to
+      hand; apply for health-fund provider numbers (Medibank/ahm, Bupa,
+      ARHG batch) via the PACFA portal.
 - [ ] **EMDR** — update About credential to "EMDR trained" after Sept 2026.
 - [x] **Press & podcasts** — DONE: Irish Times feature (Mar 2026) + two
       Healing After Infant Loss podcast episodes, linked on About page.

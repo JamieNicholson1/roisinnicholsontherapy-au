@@ -203,7 +203,7 @@ export default function PregnancyAfterLossPage() {
       {/* Testimonial */}
       <Testimonials
         heading="From a Client Who Has Been Where You Are"
-        testimonials={[allTestimonials[0]]}
+        testimonials={[allTestimonials[0], allTestimonials[2]]}
       />
 
       {/* FAQ */}

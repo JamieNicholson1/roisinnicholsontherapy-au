@@ -143,8 +143,8 @@ export default function TermsConditionsPage() {
                   </h2>
                   <div className="space-y-4">
                     <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                      Roisin Nicholson is a PACFA registered, BACP Accredited
-                      (UK) person-centred psychotherapist. Therapy sessions are provided online via
+                      Roisin Nicholson is a PACFA Reg. Clinical Counsellor and
+                      BACP Accredited (UK) person-centred psychotherapist. Therapy sessions are provided online via
                       secure video. By engaging in therapy, you acknowledge the
                       following:
                     </p>

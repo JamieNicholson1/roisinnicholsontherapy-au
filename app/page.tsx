@@ -92,7 +92,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             {[
-              { label: "PACFA Registered", sublabel: "Psychotherapist" },
+              { label: "PACFA Reg.", sublabel: "Clinical Counsellor" },
               { label: "Lived Experience", sublabel: "Baby Loss & PAL" },
               { label: "Online Australia-Wide", sublabel: "From Your Safe Space" },
               { label: "2,000+ Client Hours", sublabel: "7 Years Qualified" },

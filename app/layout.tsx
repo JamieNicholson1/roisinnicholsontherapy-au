@@ -109,7 +109,7 @@ const structuredData = {
         },
         {
           '@type': 'EducationalOccupationalCredential',
-          name: 'PACFA Registered Psychotherapist (Australia)',
+          name: 'PACFA Reg. Clinical Counsellor (Australia)',
         },
         {
           '@type': 'EducationalOccupationalCredential',

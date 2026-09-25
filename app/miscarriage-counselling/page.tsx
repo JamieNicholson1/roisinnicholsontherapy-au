@@ -203,7 +203,7 @@ export default function MiscarriageCounsellingPage() {
       {/* Testimonial */}
       <Testimonials
         heading="From a Client Who Has Been Where You Are"
-        testimonials={[allTestimonials[1]]}
+        testimonials={[allTestimonials[1], allTestimonials[2]]}
       />
 
       {/* FAQ */}
