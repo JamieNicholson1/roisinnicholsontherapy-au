@@ -29,7 +29,7 @@ Therapy** (Still Held was explored and dropped).
       `source:uk-site` for symmetry.
 - [ ] **Email address**: set up info@roisinnicholsontherapy.com.au
       (referenced throughout site)
-- [ ] **Confirm session price**: currently A$220 / 50 min (brief said
+- [x] **Confirm session price**: A$180 / 50 min as of Sep 2026 (brief said
       "over A$200")
 - [ ] New Vercel project + point domain
 
