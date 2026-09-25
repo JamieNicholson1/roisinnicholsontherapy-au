@@ -16,6 +16,13 @@ Therapy** (Still Held was explored and dropped).
       plus `country:` and `support:` tags. Env vars set on Vercel production.
       Tested end-to-end on the live site. To segment AU signups in
       Mailchimp: Audience > Tags > `source:au-site`.
+- [ ] **Meta ads**: pixel live (dataset 28377680295215785), browser Lead event
+      firing with dedup eventId. TODO: (1) Roisin to generate the
+      *Conversions API* access token (Events Manager > dataset > Settings >
+      Conversions API > Generate token — NOT the Dataset Quality API one) and
+      set it as META_CAPI_TOKEN in Vercel; (2) update privacy policy to
+      disclose Meta Pixel; (3) note Meta restricts health-related targeting —
+      keep ad creative/events generic (Lead, PageView only).
 - [ ] **UK site**: add reciprocal hreflang tags (`en-GB` self, `en-AU` ->
       www.roisinnicholsontherapy.com.au, `x-default` -> UK). The AU site
       already emits its half. Optionally tag UK-site signups
