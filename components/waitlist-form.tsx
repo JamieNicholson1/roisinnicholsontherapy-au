@@ -76,11 +76,18 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
     setStatus("loading")
     setMessage("")
 
+    // Shared between the browser pixel and the server-side Conversions API
+    // call so Meta deduplicates the Lead event.
+    const eventId =
+      typeof crypto !== "undefined" && "randomUUID" in crypto
+        ? crypto.randomUUID()
+        : `lead-${Date.now()}-${Math.random().toString(36).slice(2)}`
+
     try {
       const res = await fetch("/api/waitlist", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, eventId }),
       })
 
       const data = await res.json()
@@ -88,6 +95,13 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
       if (data.success) {
         setStatus("success")
         setMessage("You're on the waitlist! I'll be in touch as soon as a space opens up.")
+        // Meta Pixel Lead event (no-op if the pixel isn't loaded)
+        try {
+          const fbq = (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq
+          fbq?.("track", "Lead", {}, { eventID: eventId })
+        } catch {
+          // tracking must never break the form
+        }
       } else {
         setStatus("error")
         setMessage(data.error || "Something went wrong. Please try again.")

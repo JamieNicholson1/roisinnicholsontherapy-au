@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Cormorant_Garamond, DM_Sans } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { BannerProvider } from '@/components/banner-provider'
+import { MetaPixel } from '@/components/meta-pixel'
 import { WaitlistBanner } from '@/components/waitlist-banner'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
@@ -162,6 +163,7 @@ export default function RootLayout({
         </BannerProvider>
         <Footer />
         <Analytics />
+        <MetaPixel />
       </body>
     </html>
   )

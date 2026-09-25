@@ -1,9 +1,64 @@
 import { NextResponse } from "next/server"
 import crypto from "crypto"
 
+const META_PIXEL_ID = "28377680295215785"
+
+/**
+ * Server-side Meta Conversions API Lead event. Fire-and-forget: activates
+ * only when META_CAPI_TOKEN is set in the environment, and never affects the
+ * signup outcome. eventId matches the browser pixel event for deduplication.
+ */
+async function sendMetaLeadEvent(params: {
+  email: string
+  phone: string
+  eventId: string
+  request: Request
+}) {
+  const token = process.env.META_CAPI_TOKEN
+  if (!token) return
+
+  const sha256 = (v: string) =>
+    crypto.createHash("sha256").update(v).digest("hex")
+
+  const normalisedPhone = params.phone.replace(/[^0-9]/g, "")
+
+  try {
+    const res = await fetch(
+      `https://graph.facebook.com/v21.0/${META_PIXEL_ID}/events?access_token=${token}`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          data: [
+            {
+              event_name: "Lead",
+              event_time: Math.floor(Date.now() / 1000),
+              event_id: params.eventId,
+              action_source: "website",
+              event_source_url: "https://www.roisinnicholsontherapy.com.au",
+              user_data: {
+                em: [sha256(params.email.trim().toLowerCase())],
+                ph: normalisedPhone ? [sha256(normalisedPhone)] : undefined,
+                client_user_agent:
+                  params.request.headers.get("user-agent") ?? undefined,
+              },
+            },
+          ],
+        }),
+      }
+    )
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({}))
+      console.error("Meta CAPI error (signup unaffected):", err)
+    }
+  } catch (e) {
+    console.error("Meta CAPI request failed (signup unaffected):", e)
+  }
+}
+
 export async function POST(request: Request) {
   try {
-    const { firstName, lastName, email, phone, country, support } =
+    const { firstName, lastName, email, phone, country, support, eventId } =
       await request.json()
 
     if (!firstName || !lastName || !email || !phone || !country || !support) {
@@ -159,6 +214,14 @@ export async function POST(request: Request) {
       console.error("Tag request failed (subscriber still added):", tagError)
       // Don't fail the whole request — subscriber was already added
     }
+
+    // Server-side Meta Lead event (no-op until META_CAPI_TOKEN is configured)
+    await sendMetaLeadEvent({
+      email,
+      phone,
+      eventId: typeof eventId === "string" && eventId ? eventId : crypto.randomUUID(),
+      request,
+    })
 
     return NextResponse.json({
       success: true,

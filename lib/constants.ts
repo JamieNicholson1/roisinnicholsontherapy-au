@@ -10,6 +10,9 @@ export const siteConfig = {
     "https://life-after-baby-loss-a-safe-space-to-land.teachery.co/payment",
   url: "https://www.roisinnicholsontherapy.com.au",
   waitlistFull: false,
+  // Meta Events Manager dataset ID (public — appears in page source wherever
+  // the pixel runs). The Conversions API token lives in Vercel env, not here.
+  metaPixelId: "28377680295215785",
 }
 
 export const navLinks = [
