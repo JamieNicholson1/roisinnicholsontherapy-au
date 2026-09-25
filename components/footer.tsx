@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { siteConfig, serviceLinks, crisisResources } from "@/lib/constants"
 
 export function Footer() {
@@ -38,9 +39,20 @@ export function Footer() {
               baby loss and those pregnant again after loss. A safe space where
               none of your feelings are too much.
             </p>
-            <p className="font-body text-xs text-white/40 mt-4">
-              Mrs Roisin Nicholson, PACFA Reg. Clinical 33963
-            </p>
+            <div className="mt-5 flex items-center gap-3">
+              <Image
+                src="/images/pacfa-rcc.png"
+                alt="PACFA Registered Clinical Counsellor badge"
+                width={56}
+                height={56}
+                className="rounded bg-white p-0.5"
+              />
+              <p className="font-body text-xs text-white/40 leading-relaxed">
+                Mrs Roisin Nicholson
+                <br />
+                PACFA Reg. Clinical 33963
+              </p>
+            </div>
           </div>
 
           {/* Support */}

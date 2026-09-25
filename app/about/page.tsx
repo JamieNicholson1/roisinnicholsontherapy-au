@@ -202,6 +202,18 @@ export default function AboutPage() {
                 </div>
               ))}
             </div>
+            <div className="mt-12 flex flex-col items-center gap-3">
+              <Image
+                src="/images/pacfa-rcc.png"
+                alt="PACFA Registered Clinical Counsellor badge"
+                width={110}
+                height={110}
+                className="rounded-md"
+              />
+              <p className="font-body text-xs text-muted-foreground">
+                Mrs Roisin Nicholson · PACFA Reg. Clinical 33963
+              </p>
+            </div>
           </div>
         </div>
       </section>

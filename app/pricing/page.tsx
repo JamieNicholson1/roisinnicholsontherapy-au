@@ -48,7 +48,7 @@ export default function PricingPage() {
 
               <div className="mb-8">
                 <span className="font-heading text-4xl text-foreground">
-                  A$220
+                  A$180
                 </span>
                 <span className="font-body text-sm text-muted-foreground ml-1">
                   per session
