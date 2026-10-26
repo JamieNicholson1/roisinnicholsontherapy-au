@@ -61,6 +61,10 @@ export const metadata: Metadata = {
     title: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
     description: siteConfig.description,
   },
+  icons: {
+    icon: [{ url: '/icon.png', type: 'image/png', sizes: '512x512' }],
+    apple: '/apple-icon.png',
+  },
   robots: {
     index: true,
     follow: true,
@@ -82,6 +86,8 @@ const structuredData = {
       description: siteConfig.description,
       url: siteConfig.url,
       email: siteConfig.email,
+      image: `${siteConfig.url}/images/roisin-icon.jpg`,
+      logo: `${siteConfig.url}/images/roisin-icon.jpg`,
       areaServed: {
         '@type': 'Country',
         name: 'Australia',
@@ -94,6 +100,7 @@ const structuredData = {
       '@type': 'Person',
       '@id': `${siteConfig.url}/#roisin`,
       name: 'Roisin Nicholson',
+      image: `${siteConfig.url}/images/roisin-icon.jpg`,
       jobTitle: 'Person-Centred Psychotherapist',
       description:
         'PACFA registered, BACP accredited (UK) person-centred psychotherapist specialising in baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
