@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Roisin Nicholson Therapy",
-  tagline: "Baby Loss Therapy Australia",
+  tagline: "Grief and Perinatal Loss Therapy Australia",
   description:
-    "Online baby loss therapy across Australia with Roisin Nicholson — a therapist who has lived it. Support for miscarriage, stillbirth and pregnancy after loss. A safe space where none of your feelings are too much.",
+    "Online grief and perinatal loss therapy across Australia with Roisin Nicholson — a therapist who has lived it. Support for the death of someone you love, miscarriage, stillbirth and pregnancy after loss. A safe space where none of your feelings are too much.",
   email: "info@roisinnicholsontherapy.com.au",
   instagram: "https://www.instagram.com/roisinnicholson.therapy",
   instagramHandle: "@roisinnicholson.therapy",
@@ -15,17 +15,30 @@ export const siteConfig = {
   metaPixelId: "28377680295215785",
 }
 
-export const navLinks = [
+export const perinatalLinks = [
+  { label: "Miscarriage Counselling", href: "/miscarriage-counselling" },
+  { label: "Stillbirth Support", href: "/stillbirth-support" },
+  { label: "Pregnancy After Loss", href: "/pregnancy-after-loss" },
+]
+
+export interface NavLink {
+  label: string
+  href: string
+  children?: { label: string; href: string }[]
+}
+
+export const navLinks: NavLink[] = [
   { label: "About Roisin", href: "/about" },
+  { label: "Perinatal Loss", href: perinatalLinks[0].href, children: perinatalLinks },
+  { label: "Grief & Loss", href: "/grief-and-loss" },
   { label: "Therapy", href: "/therapy" },
   { label: "Pricing", href: "/pricing" },
   { label: "Grief Course", href: "/grief-course" },
 ]
 
 export const serviceLinks = [
-  { label: "Miscarriage Counselling", href: "/miscarriage-counselling" },
-  { label: "Stillbirth Support", href: "/stillbirth-support" },
-  { label: "Pregnancy After Loss", href: "/pregnancy-after-loss" },
+  ...perinatalLinks,
+  { label: "Grief & Loss Support", href: "/grief-and-loss" },
 ]
 
 export const crisisResources = [

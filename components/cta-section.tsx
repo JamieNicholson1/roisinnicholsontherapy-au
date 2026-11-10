@@ -71,7 +71,7 @@ export function CTASection({
           <ul className="space-y-2.5">
             {[
               "All sessions are online via secure video, anywhere in Australia",
-              "Sessions are also available for clients in New Zealand, the UK and Ireland",
+              "Sessions are also available for clients in New Zealand",
               "I am unable to work with clients based in the USA or Canada due to licensing requirements",
               "I do not provide crisis or emergency support",
               "Therapy is not a substitute for medical or psychiatric care",

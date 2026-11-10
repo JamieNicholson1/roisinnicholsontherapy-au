@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { Menu, X } from "lucide-react"
+import { ChevronDown, Menu, X } from "lucide-react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { navLinks } from "@/lib/constants"
@@ -54,26 +54,61 @@ export function Header() {
               Roisin Nicholson
             </span>
             <span className="font-body text-[10px] text-muted-foreground tracking-[0.2em] uppercase">
-              Baby Loss Therapy
+              Grief &amp; Perinatal Loss Therapy
             </span>
           </div>
         </Link>
 
         {/* Desktop navigation */}
-        <nav className="hidden lg:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <Link
-              key={link.label}
-              href={link.href}
-              className={`font-body text-sm transition-colors relative after:absolute after:bottom-[-2px] after:left-0 after:h-px after:w-0 hover:after:w-full after:bg-primary after:transition-all after:duration-300 ${
-                pathname === link.href
-                  ? "text-foreground after:w-full"
-                  : "text-muted-foreground hover:text-foreground"
-              }`}
-            >
-              {link.label}
-            </Link>
-          ))}
+        <nav className="hidden lg:flex items-center gap-7">
+          {navLinks.map((link) => {
+            const isActive = link.children
+              ? link.children.some((child) => child.href === pathname)
+              : pathname === link.href
+            const linkClass = `font-body text-sm transition-colors relative after:absolute after:bottom-[-2px] after:left-0 after:h-px after:w-0 hover:after:w-full after:bg-primary after:transition-all after:duration-300 ${
+              isActive
+                ? "text-foreground after:w-full"
+                : "text-muted-foreground hover:text-foreground"
+            }`
+
+            if (!link.children) {
+              return (
+                <Link key={link.label} href={link.href} className={linkClass}>
+                  {link.label}
+                </Link>
+              )
+            }
+
+            return (
+              <div key={link.label} className="relative group">
+                <button
+                  type="button"
+                  aria-haspopup="true"
+                  className={`${linkClass} inline-flex items-center gap-1`}
+                >
+                  {link.label}
+                  <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                </button>
+                <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-200">
+                  <div className="min-w-[230px] rounded-md border border-border/60 bg-background shadow-lg py-2">
+                    {link.children.map((child) => (
+                      <Link
+                        key={child.href}
+                        href={child.href}
+                        className={`block px-5 py-2.5 font-body text-sm transition-colors ${
+                          pathname === child.href
+                            ? "text-foreground bg-secondary"
+                            : "text-muted-foreground hover:text-foreground hover:bg-secondary/60"
+                        }`}
+                      >
+                        {child.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )
+          })}
           <a
             href="/#waitlist"
             className="inline-flex items-center justify-center rounded-sm bg-primary px-6 py-2.5 font-body text-sm text-primary-foreground hover:bg-primary-dark transition-all duration-200 hover:shadow-md"
@@ -95,23 +130,42 @@ export function Header() {
       {/* Mobile slide-out menu */}
       <div
         className={`lg:hidden overflow-hidden transition-all duration-300 ${
-          isOpen ? "max-h-[400px] opacity-100" : "max-h-0 opacity-0"
+          isOpen ? "max-h-[640px] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
         <nav className="flex flex-col px-6 pb-6 gap-1 bg-background/95 backdrop-blur-md border-t border-border/30">
-          {navLinks.map((link) => (
-            <Link
-              key={link.label}
-              href={link.href}
-              className={`font-body text-sm transition-colors py-3 border-b border-border/30 ${
-                pathname === link.href
-                  ? "text-foreground font-medium"
-                  : "text-muted-foreground hover:text-foreground"
-              }`}
-            >
-              {link.label}
-            </Link>
-          ))}
+          {navLinks.map((link) =>
+            link.children ? (
+              <div key={link.label} className="py-3 border-b border-border/30">
+                <p className="font-body text-sm text-foreground mb-1">{link.label}</p>
+                {link.children.map((child) => (
+                  <Link
+                    key={child.href}
+                    href={child.href}
+                    className={`block pl-4 py-2 font-body text-sm transition-colors ${
+                      pathname === child.href
+                        ? "text-foreground font-medium"
+                        : "text-muted-foreground hover:text-foreground"
+                    }`}
+                  >
+                    {child.label}
+                  </Link>
+                ))}
+              </div>
+            ) : (
+              <Link
+                key={link.label}
+                href={link.href}
+                className={`font-body text-sm transition-colors py-3 border-b border-border/30 ${
+                  pathname === link.href
+                    ? "text-foreground font-medium"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                {link.label}
+              </Link>
+            )
+          )}
           <a
             href="/#waitlist"
             className="inline-flex items-center justify-center rounded-sm bg-primary px-6 py-3 font-body text-sm text-primary-foreground hover:bg-primary-dark transition-colors mt-3 w-full"

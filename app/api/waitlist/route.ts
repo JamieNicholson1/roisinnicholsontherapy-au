@@ -3,6 +3,15 @@ import crypto from "crypto"
 
 const META_PIXEL_ID = "28377680295215785"
 
+const ALLOWED_COUNTRIES = ["Australia", "New Zealand"]
+const AU_STATES = ["WA", "NT", "SA", "QLD", "NSW", "ACT", "VIC", "TAS"]
+
+// Roisin's Mailchimp flows key off these exact tag names
+const SUPPORT_TAGS: Record<string, string> = {
+  perinatal: "babyloss",
+  general: "general grief",
+}
+
 /**
  * Server-side Meta Conversions API Lead event. Fire-and-forget: activates
  * only when META_CAPI_TOKEN is set in the environment, and never affects the
@@ -58,12 +67,34 @@ async function sendMetaLeadEvent(params: {
 
 export async function POST(request: Request) {
   try {
-    const { firstName, lastName, email, phone, country, support, eventId } =
+    const { firstName, lastName, email, phone, country, state, support, details, eventId } =
       await request.json()
 
     if (!firstName || !lastName || !email || !phone || !country || !support) {
       return NextResponse.json(
-        { error: "Please fill in all fields." },
+        { error: "Please fill in all required fields." },
+        { status: 400 }
+      )
+    }
+
+    if (!ALLOWED_COUNTRIES.includes(country)) {
+      return NextResponse.json(
+        { error: "This waitlist is for clients in Australia and New Zealand." },
+        { status: 400 }
+      )
+    }
+
+    if (country === "Australia" && !AU_STATES.includes(state)) {
+      return NextResponse.json(
+        { error: "Please select your state." },
+        { status: 400 }
+      )
+    }
+
+    const griefTag = SUPPORT_TAGS[support]
+    if (!griefTag) {
+      return NextResponse.json(
+        { error: "Please choose the type of support you're looking for." },
         { status: 400 }
       )
     }
@@ -188,14 +219,17 @@ export async function POST(request: Request) {
     const alreadySubscribed =
       memberData.status === "subscribed" && memberRes.status === 200
 
-    // Step 2: Add tags — source site + "waitlist" + country + support type
+    // Step 2: Add tags — source site + "waitlist" + country + state + grief type
     // "source:au-site" distinguishes AU signups from UK-site signups in the shared audience
     const tags: { name: string; status: string }[] = [
       { name: "source:au-site", status: "active" },
       { name: "waitlist", status: "active" },
       { name: `country:${country}`, status: "active" },
-      { name: `support:${support}`, status: "active" },
+      { name: griefTag, status: "active" },
     ]
+    if (country === "Australia") {
+      tags.push({ name: `state:${state}`, status: "active" })
+    }
 
     try {
       const tagUrl = `${baseUrl}/members/${subscriberHash}/tags`
@@ -213,6 +247,23 @@ export async function POST(request: Request) {
     } catch (tagError) {
       console.error("Tag request failed (subscriber still added):", tagError)
       // Don't fail the whole request — subscriber was already added
+    }
+
+    // Step 3: Save the free-text answer as a note on the contact
+    const note = typeof details === "string" ? details.trim().slice(0, 2000) : ""
+    if (note) {
+      try {
+        const noteRes = await fetch(`${baseUrl}/members/${subscriberHash}/notes`, {
+          method: "POST",
+          headers,
+          body: JSON.stringify({ note: `Waitlist — what support they're looking for:\n${note}` }),
+        })
+        if (!noteRes.ok) {
+          console.error("Mailchimp note error (subscriber still added):", await noteRes.json())
+        }
+      } catch (noteError) {
+        console.error("Note request failed (subscriber still added):", noteError)
+      }
     }
 
     // Server-side Meta Lead event (no-op until META_CAPI_TOKEN is configured)

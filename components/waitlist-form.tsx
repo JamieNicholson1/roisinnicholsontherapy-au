@@ -9,18 +9,24 @@ interface WaitlistFormProps {
 }
 
 const supportOptions = [
-  { id: "baby-loss", label: "Baby loss support" },
-  { id: "pregnancy-after-loss", label: "Pregnancy after loss" },
-  { id: "parenting-after-loss", label: "Parenting after loss" },
-  { id: "not-sure", label: "Not sure yet" },
+  { value: "perinatal", label: "Perinatal grief (baby loss, pregnancy or parenting after loss)" },
+  { value: "general", label: "General grief and loss support" },
 ]
 
 const countryOptions = [
   { value: "Australia", code: "+61" },
   { value: "New Zealand", code: "+64" },
-  { value: "United Kingdom", code: "+44" },
-  { value: "Ireland", code: "+353" },
-  { value: "Other", code: "" },
+]
+
+const stateOptions = [
+  { value: "WA", label: "Western Australia (Perth time)" },
+  { value: "NT", label: "Northern Territory (Darwin time)" },
+  { value: "SA", label: "South Australia (Adelaide time)" },
+  { value: "QLD", label: "Queensland (Brisbane time)" },
+  { value: "NSW", label: "New South Wales (Sydney time)" },
+  { value: "ACT", label: "Australian Capital Territory (Canberra time)" },
+  { value: "VIC", label: "Victoria (Melbourne time)" },
+  { value: "TAS", label: "Tasmania (Hobart time)" },
 ]
 
 export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFormProps) {
@@ -30,7 +36,9 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
     email: "",
     phone: "",
     country: "",
+    state: "",
     support: "",
+    details: "",
   })
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle")
   const [message, setMessage] = useState("")
@@ -42,21 +50,13 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
       const next = { ...prev, [field]: value }
       // When country changes, auto-fill phone prefix
       if (field === "country") {
+        if (value !== "Australia") next.state = ""
         const match = countryOptions.find((c) => c.value === value)
-        if (match?.code) {
-          // Set prefix if phone is empty, or is just a previous country prefix (with or without trailing space)
-          const trimmedPhone = prev.phone.trim()
-          const isJustPrefix = !trimmedPhone || countryOptions.some((c) => c.code === trimmedPhone)
-          if (isJustPrefix) {
-            next.phone = match.code + " "
-          }
-        } else {
-          // "Other" selected — clear prefix if phone is just a prefix
-          const trimmedPhone = prev.phone.trim()
-          const isJustPrefix = !trimmedPhone || countryOptions.some((c) => c.code === trimmedPhone)
-          if (isJustPrefix) {
-            next.phone = ""
-          }
+        // Set prefix if phone is empty, or is just a previous country prefix (with or without trailing space)
+        const trimmedPhone = prev.phone.trim()
+        const isJustPrefix = !trimmedPhone || countryOptions.some((c) => c.code === trimmedPhone)
+        if (match && isJustPrefix) {
+          next.phone = match.code + " "
         }
       }
       return next
@@ -67,9 +67,17 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
 
-    if (!form.firstName.trim() || !form.lastName.trim() || !form.email.trim() || !form.phone.trim() || !form.country.trim() || !form.support) {
+    if (
+      !form.firstName.trim() ||
+      !form.lastName.trim() ||
+      !form.email.trim() ||
+      !form.phone.trim() ||
+      !form.country.trim() ||
+      (form.country === "Australia" && !form.state) ||
+      !form.support
+    ) {
       setStatus("error")
-      setMessage("Please fill in all fields.")
+      setMessage("Please fill in all required fields.")
       return
     }
 
@@ -268,72 +276,77 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
         </div>
       </div>
 
-      <div className="mb-6">
-        <p className={labelClass}>
-          What kind of support are you looking for?
-        </p>
-        <div className="grid grid-cols-2 gap-2 mt-1">
-          {supportOptions.map((opt) => (
-            <StrikethroughField key={opt.id}>
-              <label
-                className={`flex items-center gap-3 rounded-sm transition-all duration-200 px-4 py-3 ${
-                  disabled ? "cursor-default" : "cursor-pointer"
-                } ${
-                  form.support === opt.id
-                    ? isDark
-                      ? "bg-white/20 border border-white/40"
-                      : "bg-primary/10 border border-primary/30"
-                    : isDark
-                      ? "bg-white/5 border border-white/10"
-                      : "bg-card border border-border"
-                }`}
-              >
-                <input
-                  type="radio"
-                  name="support"
-                  value={opt.id}
-                  checked={form.support === opt.id}
-                  onChange={(e) => update("support", e.target.value)}
-                  disabled={disabled}
-                  tabIndex={disabled ? -1 : undefined}
-                  className="sr-only"
-                />
-                <div
-                  className={`h-4 w-4 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors ${
-                    form.support === opt.id
-                      ? isDark
-                        ? "border-white bg-white"
-                        : "border-primary bg-primary"
-                      : isDark
-                        ? "border-white/30"
-                        : "border-border"
-                  }`}
-                >
-                  {form.support === opt.id && (
-                    <div
-                      className={`h-1.5 w-1.5 rounded-full ${
-                        isDark ? "bg-primary-dark" : "bg-white"
-                      }`}
-                    />
-                  )}
-                </div>
-                <span
-                  className={`font-body text-sm ${
-                    form.support === opt.id
-                      ? isDark
-                        ? "text-white"
-                        : "text-foreground"
-                      : isDark
-                        ? "text-white/60"
-                        : "text-muted-foreground"
-                  }`}
-                >
-                  {opt.label}
-                </span>
-              </label>
-            </StrikethroughField>
-          ))}
+      {form.country === "Australia" && (
+        <div className="mb-4">
+          <label htmlFor="wl-state" className={labelClass}>
+            State / Time Zone
+          </label>
+          <StrikethroughField>
+            <select
+              id="wl-state"
+              value={form.state}
+              onChange={(e) => update("state", e.target.value)}
+              required
+              disabled={disabled}
+              tabIndex={disabled ? -1 : undefined}
+              className={`${inputBase} ${!form.state ? (isDark ? "text-white/40" : "text-muted-foreground") : ""}`}
+            >
+              <option value="" disabled>
+                Select your state
+              </option>
+              {stateOptions.map((s) => (
+                <option key={s.value} value={s.value}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+          </StrikethroughField>
         </div>
+      )}
+
+      <div className="mb-4">
+        <label htmlFor="wl-support" className={labelClass}>
+          What kind of support are you looking for?
+        </label>
+        <StrikethroughField>
+          <select
+            id="wl-support"
+            value={form.support}
+            onChange={(e) => update("support", e.target.value)}
+            required
+            disabled={disabled}
+            tabIndex={disabled ? -1 : undefined}
+            className={`${inputBase} ${!form.support ? (isDark ? "text-white/40" : "text-muted-foreground") : ""}`}
+          >
+            <option value="" disabled>
+              Select the type of support
+            </option>
+            {supportOptions.map((opt) => (
+              <option key={opt.value} value={opt.value}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
+        </StrikethroughField>
+      </div>
+
+      <div className="mb-6">
+        <label htmlFor="wl-details" className={labelClass}>
+          Tell me a little about what&apos;s brought you here (optional)
+        </label>
+        <StrikethroughField>
+          <textarea
+            id="wl-details"
+            value={form.details}
+            onChange={(e) => update("details", e.target.value)}
+            placeholder="Please share as much or as little as feels comfortable — who or what you've lost, and what support you're hoping for."
+            rows={4}
+            maxLength={2000}
+            disabled={disabled}
+            tabIndex={disabled ? -1 : undefined}
+            className={`${inputBase} resize-y`}
+          />
+        </StrikethroughField>
       </div>
 
       {status === "error" && message && (
@@ -375,7 +388,8 @@ export function WaitlistForm({ variant = "light", disabled = false }: WaitlistFo
           isDark ? "text-white/40" : "text-muted-foreground"
         }`}
       >
-        Your information is kept completely confidential.
+        This waitlist is for clients in Australia and New Zealand. Your
+        information is kept completely confidential.
       </p>
     </form>
   )

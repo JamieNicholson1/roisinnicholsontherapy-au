@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og"
 
 export const runtime = "edge"
-export const alt = "Roisin Nicholson Therapy — Baby Loss Therapy Australia"
+export const alt = "Roisin Nicholson Therapy — Grief & Perinatal Loss Therapy Australia"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -41,7 +41,7 @@ export default function OgImage() {
             display: "flex",
           }}
         >
-          Baby Loss Therapy Australia
+          Grief & Perinatal Loss Therapy Australia
         </div>
         <div
           style={{

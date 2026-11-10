@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/miscarriage-counselling", priority: 0.9 },
     { path: "/stillbirth-support", priority: 0.9 },
     { path: "/pregnancy-after-loss", priority: 0.9 },
+    { path: "/grief-and-loss", priority: 0.9 },
     { path: "/therapy", priority: 0.8 },
     { path: "/about", priority: 0.8 },
     { path: "/pricing", priority: 0.7 },

@@ -26,11 +26,14 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
+    default: 'Roisin Nicholson Therapy | Grief & Perinatal Loss Therapy Australia',
     template: '%s | Roisin Nicholson Therapy',
   },
   description: siteConfig.description,
   keywords: [
+    'grief counselling Australia',
+    'grief therapist online',
+    'bereavement counselling Australia',
     'baby loss therapy Australia',
     'baby loss therapist',
     'miscarriage counselling Australia',
@@ -53,12 +56,12 @@ export const metadata: Metadata = {
     locale: 'en_AU',
     url: siteConfig.url,
     siteName: "Roisin Nicholson Therapy",
-    title: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
+    title: 'Roisin Nicholson Therapy | Grief & Perinatal Loss Therapy Australia',
     description: siteConfig.description,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Roisin Nicholson Therapy | Baby Loss Therapy Australia',
+    title: 'Roisin Nicholson Therapy | Grief & Perinatal Loss Therapy Australia',
     description: siteConfig.description,
   },
   icons: {
@@ -82,7 +85,7 @@ const structuredData = {
       '@type': 'ProfessionalService',
       '@id': `${siteConfig.url}/#organization`,
       name: "Roisin Nicholson Therapy",
-      alternateName: "Roisin Nicholson — Baby Loss Therapist Australia",
+      alternateName: "Roisin Nicholson — Grief & Perinatal Loss Therapist Australia",
       description: siteConfig.description,
       url: siteConfig.url,
       email: siteConfig.email,
@@ -103,7 +106,7 @@ const structuredData = {
       image: `${siteConfig.url}/images/roisin-icon.jpg`,
       jobTitle: 'Person-Centred Psychotherapist',
       description:
-        'PACFA registered, BACP accredited (UK) person-centred psychotherapist specialising in baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
+        'PACFA registered, BACP accredited (UK) person-centred clinical counsellor supporting grief and loss of every kind, with a specialist focus on baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
       alumniOf: {
         '@type': 'CollegeOrUniversity',
         name: 'University of Nottingham',

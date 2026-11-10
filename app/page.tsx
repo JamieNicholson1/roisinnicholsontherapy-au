@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-import { Heart, Baby, Shield } from "lucide-react"
+import { Heart, Baby, Shield, Leaf } from "lucide-react"
 import { ServiceCard } from "@/components/service-card"
 import { CTASection } from "@/components/cta-section"
 import { Testimonials } from "@/components/testimonials"
@@ -16,7 +16,7 @@ export default function Home() {
           <div className="max-w-2xl">
             {/* Main heading */}
             <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.15] text-foreground text-balance mb-6">
-              Baby Loss Therapy in Australia,{" "}
+              Grief and Perinatal Loss Therapy in Australia,{" "}
               <span className="text-primary">
                 With a Therapist Who Has Lived It
               </span>
@@ -24,10 +24,10 @@ export default function Home() {
 
             {/* Sub-copy */}
             <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-8 max-w-xl">
-              I&apos;m Roisin &mdash; a psychotherapist specialising in
-              miscarriage, stillbirth and pregnancy after loss, and a mum who
-              carries her own son with her. This is a space where none of your
-              feelings are too much.
+              I&apos;m Roisin &mdash; a counsellor supporting people through
+              grief of all kinds, with a deep focus on miscarriage, stillbirth
+              and pregnancy after loss, and a mum who carries her own son with
+              her. This is a space where none of your feelings are too much.
             </p>
 
             {/* Brief intro */}
@@ -71,7 +71,7 @@ export default function Home() {
             <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl">
               <Image
                 src="/images/roisin-hero.jpg"
-                alt="Roisin Nicholson, baby loss therapist, sitting outdoors in warm evening light in Australia"
+                alt="Roisin Nicholson, grief and perinatal loss therapist, sitting outdoors in warm evening light in Australia"
                 fill
                 className="object-cover object-[center_25%]"
                 priority
@@ -93,7 +93,7 @@ export default function Home() {
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             {[
               { label: "PACFA Reg.", sublabel: "Clinical Counsellor" },
-              { label: "Lived Experience", sublabel: "Baby Loss & PAL" },
+              { label: "Lived Experience", sublabel: "Grief & Baby Loss" },
               { label: "Online Australia-Wide", sublabel: "From Your Safe Space" },
               { label: "2,000+ Client Hours", sublabel: "7 Years Qualified" },
             ].map((item) => (
@@ -132,7 +132,15 @@ export default function Home() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            <ServiceCard
+              title="Grief & Loss Support"
+              description="Whether you've lost a parent, a partner, a sibling or a friend, your grief deserves space. No right way to do this, and no timeline to follow."
+              href="/grief-and-loss"
+              icon={
+                <Leaf className="h-7 w-7" strokeWidth={1.5} />
+              }
+            />
             <ServiceCard
               title="Miscarriage Counselling"
               description="Your loss is real, whatever the world calls 'early'. A compassionate space to grieve a baby the world may never have met — at your own pace."
@@ -170,7 +178,7 @@ export default function Home() {
               <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-lg">
                 <Image
                   src="/images/roisin-portrait.jpg"
-                  alt="Roisin Nicholson — Baby Loss Therapist"
+                  alt="Roisin Nicholson — Grief and Perinatal Loss Therapist"
                   fill
                   className="object-cover object-[center_30%]"
                 />
@@ -188,15 +196,21 @@ export default function Home() {
 
               <div className="space-y-5">
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  My first baby, my son Arlo, was stillborn. I later experienced
-                  a miscarriage, and I now parent two living children alongside
-                  the memory of the babies I carry with me. When I tell you I
-                  understand &mdash; I mean in my bones.
+                  Grief has shaped my life, and it&apos;s at the heart of my
+                  work. My first baby, my son Arlo, was stillborn. I later
+                  experienced a miscarriage, and I now parent two living
+                  children alongside the memory of the babies I carry with me.
                 </p>
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
-                  I&apos;m a PACFA registered person-centred psychotherapist
-                  specialising in baby loss and pregnancy after loss, working
-                  online with parents across Australia.
+                  I&apos;ve known other losses too &mdash; the death of family
+                  members, a very close friend, and the quieter grief of leaving
+                  home and building a life far from where I started. When I tell
+                  you I understand, I mean in my bones.
+                </p>
+                <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
+                  I&apos;m a PACFA registered person-centred clinical counsellor
+                  working online across Australia. My work focuses on grief of
+                  all kinds, including baby loss and pregnancy after loss.
                 </p>
               </div>
 

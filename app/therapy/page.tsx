@@ -5,9 +5,9 @@ import { CTASection } from "@/components/cta-section"
 import { serviceLinks } from "@/lib/constants"
 
 export const metadata: Metadata = {
-  title: "Online Baby Loss Therapy Australia",
+  title: "Online Grief & Perinatal Loss Therapy Australia",
   description:
-    "Online therapy across Australia for baby loss, miscarriage, stillbirth and pregnancy after loss. Person-centred psychotherapy with practical tools for grief, anxiety and trauma.",
+    "Online therapy across Australia for grief and loss, including baby loss, miscarriage, stillbirth and pregnancy after loss. Person-centred psychotherapy with practical tools for grief, anxiety and trauma.",
   alternates: { canonical: "/therapy" },
 }
 
@@ -25,9 +25,11 @@ export default function TherapyPage() {
               Therapy That Understands Your Loss
             </h1>
             <p className="font-body text-lg text-muted-foreground leading-relaxed mb-8">
-              As someone who has experienced the devastating loss of a baby, I
-              know that grief after baby loss is unlike anything else. I offer
-              compassionate, experienced support online across Australia.
+              As someone who has lived through the loss of a baby, and other
+              losses too, I know that grief is unlike anything else. I offer
+              compassionate, experienced support online across Australia
+              &mdash; for grief of every kind, and for baby loss and pregnancy
+              after loss.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               {serviceLinks.map((link) => (

@@ -381,7 +381,7 @@ export default function PrivacyPolicyPage() {
               </h2>
               <p className="font-body text-sm text-muted-foreground leading-relaxed">
                 Some of our third-party service providers (such as Mailchimp and
-                Vercel) may process data outside the UK. Where this occurs, we
+                Vercel) may process data outside Australia. Where this occurs, we
                 ensure appropriate safeguards are in place, including Standard
                 Contractual Clauses or adequacy decisions, to protect your data
                 in accordance with the Privacy Act 1988 (Cth).

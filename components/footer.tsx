@@ -31,13 +31,13 @@ export function Footer() {
                 Roisin Nicholson
               </p>
               <p className="font-body text-[10px] text-white/40 tracking-[0.2em] uppercase">
-                Baby Loss Therapy
+                Grief &amp; Perinatal Loss Therapy
               </p>
             </div>
             <p className="font-body text-sm text-white/50 leading-relaxed">
-              Online therapy across Australia for parents who have experienced
-              baby loss and those pregnant again after loss. A safe space where
-              none of your feelings are too much.
+              Online therapy across Australia for grief and loss of every
+              kind, including baby loss and pregnancy after loss. A safe space
+              where none of your feelings are too much.
             </p>
             <div className="mt-5 flex items-center gap-3">
               <Image
