@@ -5,7 +5,7 @@ import { BannerProvider } from '@/components/banner-provider'
 import { MetaPixel } from '@/components/meta-pixel'
 import { WaitlistBanner } from '@/components/waitlist-banner'
 import { Header } from '@/components/header'
-import { Footer } from '@/components/footer'
+import { SiteFooter } from '@/components/site-footer'
 import { siteConfig } from '@/lib/constants'
 import './globals.css'
 
@@ -175,7 +175,7 @@ export default function RootLayout({
             {children}
           </main>
         </BannerProvider>
-        <Footer />
+        <SiteFooter />
         <Analytics />
         <MetaPixel />
       </body>

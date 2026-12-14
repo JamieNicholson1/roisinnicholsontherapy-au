@@ -4,6 +4,7 @@ export const siteConfig = {
   description:
     "Online grief and perinatal loss therapy across Australia with Roisin Nicholson — a therapist who has lived it. Support for the death of someone you love, miscarriage, stillbirth and pregnancy after loss. A safe space where none of your feelings are too much.",
   email: "info@roisinnicholsontherapy.com.au",
+  freeCallUrl: "https://calendar.app.google/mADqtC92getjpCW59",
   instagram: "https://www.instagram.com/roisinnicholson.therapy",
   instagramHandle: "@roisinnicholson.therapy",
   griefCourse:

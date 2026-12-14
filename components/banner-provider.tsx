@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, useEffect, type ReactNode } from "react"
+import { usePathname } from "next/navigation"
 
 interface BannerContextType {
   isBannerVisible: boolean
@@ -17,15 +18,20 @@ export function useBanner() {
 }
 
 export function BannerProvider({ children }: { children: ReactNode }) {
+  const pathname = usePathname()
   // Start hidden to avoid layout shift on hydration
   const [isBannerVisible, setIsBannerVisible] = useState(false)
 
   useEffect(() => {
+    if (pathname === "/free-call") {
+      setIsBannerVisible(false)
+      return
+    }
     const dismissed = localStorage.getItem("waitlist-banner-dismissed")
     if (!dismissed) {
       setIsBannerVisible(true)
     }
-  }, [])
+  }, [pathname])
 
   const dismissBanner = () => {
     setIsBannerVisible(false)

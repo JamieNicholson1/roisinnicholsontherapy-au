@@ -36,6 +36,35 @@ export function Header() {
     }
   }, [isOpen])
 
+  if (pathname === "/free-call") {
+    return (
+      <header
+        className={`fixed left-0 right-0 z-50 transition-all duration-300 top-0 ${
+          scrolled
+            ? "bg-background/95 backdrop-blur-md shadow-sm"
+            : "bg-background/80 backdrop-blur-sm"
+        }`}
+      >
+        <div className="mx-auto max-w-7xl flex items-center justify-between px-6 py-4 lg:py-5">
+          <Link href="/free-call" className="flex flex-col">
+            <span className="font-heading text-xl md:text-2xl tracking-tight text-foreground leading-tight">
+              Roisin Nicholson
+            </span>
+            <span className="font-body text-[10px] text-muted-foreground tracking-[0.2em] uppercase">
+              Grief &amp; Perinatal Loss Therapy
+            </span>
+          </Link>
+          <a
+            href="#book"
+            className="inline-flex items-center justify-center rounded-sm bg-primary px-5 py-2.5 font-body text-sm text-primary-foreground hover:bg-primary-dark transition-all duration-200"
+          >
+            Book a free call
+          </a>
+        </div>
+      </header>
+    )
+  }
+
   return (
     <header
       className={`fixed left-0 right-0 z-50 transition-all duration-300 ${
