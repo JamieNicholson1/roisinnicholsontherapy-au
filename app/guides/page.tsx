@@ -25,6 +25,11 @@ const guides = [
     text: "Use the baby's name if you know it. Say you are sorry. You do not need to find a reason.",
   },
   {
+    href: "/guides/what-to-say-after-a-miscarriage",
+    title: "What can I say after a miscarriage?",
+    text: "Say you are sorry. Do not ask how many weeks they were, or call this an early loss.",
+  },
+  {
     href: "/guides/what-happens-on-the-free-call",
     title: "What happens on the free 15-minute call?",
     text: "It is a conversation so you can get a sense of me. It is not a therapy session, and it is free.",

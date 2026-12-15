@@ -283,6 +283,10 @@ export default function Home() {
                 label: "What can I say after a stillbirth?",
               },
               {
+                href: "/guides/what-to-say-after-a-miscarriage",
+                label: "What can I say after a miscarriage?",
+              },
+              {
                 href: "/guides/what-happens-on-the-free-call",
                 label: "What happens on the free 15-minute call?",
               },

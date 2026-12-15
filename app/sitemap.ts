@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/guides/online-counselling-across-australia", priority: 0.7 },
     { path: "/guides/medicare-and-private-health", priority: 0.7 },
     { path: "/guides/what-to-say-after-a-stillbirth", priority: 0.7 },
+    { path: "/guides/what-to-say-after-a-miscarriage", priority: 0.7 },
     { path: "/guides/what-happens-on-the-free-call", priority: 0.7 },
     { path: "/grief-course", priority: 0.7 },
     { path: "/privacy-policy", priority: 0.2 },
