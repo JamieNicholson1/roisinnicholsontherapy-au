@@ -40,7 +40,6 @@ export const metadata: Metadata = {
     'pregnancy after loss counselling',
     'perinatal loss counselling',
     'grief counsellor online Australia',
-    'pregnancy loss support Perth',
   ],
   alternates: {
     canonical: '/',
@@ -105,7 +104,7 @@ const structuredData = {
       image: `${siteConfig.url}/images/roisin-icon.jpg`,
       jobTitle: 'Person-Centred Psychotherapist',
       description:
-        'PACFA registered, BACP accredited (UK) person-centred clinical counsellor supporting grief and loss of every kind, with a particular focus on baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
+        'PACFA registered, BACP accredited (UK) person-centred clinical counsellor supporting grief and loss of every kind, with a particular focus on baby loss, miscarriage, stillbirth and pregnancy after loss. Working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
       alumniOf: {
         '@type': 'CollegeOrUniversity',
         name: 'University of Nottingham',

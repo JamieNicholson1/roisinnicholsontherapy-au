@@ -159,8 +159,7 @@ export function Footer() {
             </a>
           </div>
           <p className="font-body text-xs text-white/30 text-center sm:text-right">
-            Roisin Nicholson Therapy · Perth, Western Australia · Services
-            provided under Australian law.
+            Roisin Nicholson Therapy · Services provided under Australian law.
           </p>
         </div>
       </div>

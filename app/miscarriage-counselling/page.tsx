@@ -29,7 +29,7 @@ const faqs = [
   {
     question: "How does online miscarriage counselling work in Australia?",
     answer:
-      "Sessions are held via secure video from wherever you feel safest — your sofa, your car, wherever works. I work with clients across all Australian states and time zones from my base in Perth. There are no waiting rooms, no clinical settings, and no need to explain the basics of pregnancy loss to your therapist.",
+      "Sessions are held via secure video from wherever you feel safest, such as your sofa. I work with clients across all Australian states and time zones. There are no waiting rooms, no clinical settings, and no need to explain the basics of pregnancy loss to your therapist.",
   },
 ]
 

@@ -48,7 +48,7 @@ export default function GuidesPage() {
         </h1>
         <p className="font-body text-lg text-muted-foreground leading-relaxed mb-12">
           I&apos;m Roisin Nicholson, a PACFA registered clinical counsellor
-          working online from Perth with people across Australia. These are the
+          working online with people across Australia. These are the
           questions people ask before they get in touch.
         </p>
         <ul className="space-y-8">

@@ -231,7 +231,7 @@ export default function TherapyPage() {
                     href="/guides/online-counselling-across-australia"
                     className="text-primary underline underline-offset-2 hover:text-primary-dark transition-colors"
                   >
-                    How online counselling works if you are not in Perth
+                    How online counselling works across Australia
                   </Link>
                   .
                 </p>

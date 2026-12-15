@@ -3,7 +3,7 @@ import { GuideArticle } from "@/components/guide-article"
 
 const question = "Can I see a grief counsellor online from another state?"
 const answer =
-  "Yes. If you live in Queensland, New South Wales, Victoria, South Australia, Western Australia, Tasmania, the ACT or the Northern Territory, you can see me online. I am Roisin Nicholson, a PACFA registered clinical counsellor (33963), based in Perth. Sessions are 50 minutes by secure video and cost A$180. I also work with clients in New Zealand. I cannot work with clients in the USA or Canada."
+  "Yes. If you live in Queensland, New South Wales, Victoria, South Australia, Western Australia, Tasmania, the ACT or the Northern Territory, you can see me online. I am Roisin Nicholson, a PACFA registered clinical counsellor (33963). Sessions are 50 minutes by secure video and cost A$180. I also work with clients in New Zealand. I cannot work with clients in the USA or Canada."
 
 export const metadata: Metadata = {
   title: "Online Grief Counselling Across Australia",
@@ -25,12 +25,12 @@ export default function OnlineCounsellingGuidePage() {
     >
       <section>
         <h2 className="font-heading text-2xl md:text-3xl text-foreground mb-4">
-          You do not have to be in Perth
+          You can join from home
         </h2>
         <p>
           The session happens wherever you have a private spot and a reasonable
-          internet connection. People join from the sofa, the car, or a spare
-          room at work. There is no waiting room and no need to travel.
+          internet connection. People join from the sofa or a spare room. There
+          is no waiting room and no need to travel.
         </p>
       </section>
       <section>

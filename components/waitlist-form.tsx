@@ -19,7 +19,7 @@ const countryOptions = [
 ]
 
 const stateOptions = [
-  { value: "WA", label: "Western Australia (Perth time)" },
+  { value: "WA", label: "Western Australia" },
   { value: "NT", label: "Northern Territory (Darwin time)" },
   { value: "SA", label: "South Australia (Adelaide time)" },
   { value: "QLD", label: "Queensland (Brisbane time)" },

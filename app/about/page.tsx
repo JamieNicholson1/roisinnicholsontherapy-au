@@ -52,7 +52,7 @@ export default function AboutPage() {
                 </p>
               </div>
             </div>
-            <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg w-full mx-auto max-w-md lg:max-w-[26rem]">
+            <div className="relative rounded-lg overflow-hidden aspect-[3/4] shadow-lg w-full mx-auto max-w-[20rem]">
               <Image
                 src="/images/roisin-portrait.jpg"
                 alt="Roisin Nicholson — Grief and Perinatal Loss Therapist"
@@ -281,7 +281,7 @@ export default function AboutPage() {
               </p>
               <ul className="space-y-3">
                 {[
-                  "Outdoors with my kids — the WA sunshine helps",
+                  "Outdoors with my kids",
                   "At the gym or out hiking",
                   "Nose deep in a good book",
                   "Planning our next family adventure",
@@ -301,7 +301,7 @@ export default function AboutPage() {
                 src="/images/roisin-relaxed.jpg"
                 alt="Roisin relaxing outdoors in the Australian evening light"
                 fill
-                className="object-cover object-[center_18%]"
+                className="object-cover object-top"
               />
             </div>
           </div>
@@ -354,7 +354,6 @@ export default function AboutPage() {
                 {[
                   "All sessions are online via secure video, anywhere in Australia",
                   "I also work with clients in New Zealand",
-                  "Based in the UK or Ireland? Please enquire via roisinnicholsontherapy.com",
                   "I am unable to work with clients based in the USA or Canada due to licensing requirements",
                   "I do not provide crisis or emergency support",
                   "Therapy is not a substitute for medical or psychiatric care",

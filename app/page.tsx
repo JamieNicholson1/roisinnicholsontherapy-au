@@ -198,7 +198,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Image column */}
-            <div className="relative">
+            <div className="relative mx-auto w-full max-w-[20rem]">
               <div className="relative rounded-lg overflow-hidden aspect-[4/5] shadow-lg">
                 <Image
                   src="/images/roisin-portrait.jpg"
