@@ -195,7 +195,7 @@ export default function AboutPage() {
                 },
                 {
                   title: "Trauma-Informed Care",
-                  text: "Person-centred, trauma-informed and somatic approaches, with EMDR where it may help.",
+                  text: "Person-centred, trauma-informed and somatic approaches, including EMDR.",
                 },
                 {
                   title: "Room for Every Loss",
@@ -237,7 +237,7 @@ export default function AboutPage() {
                 "7 years as a qualified counsellor — 2,000+ client hours",
                 "Foundation for Infant Loss — Pregnancy & Infant Loss Training (2024)",
                 "Rainbow Baby certification — Foundation for Infant Loss (2024)",
-                "EMDR training in progress — EMDR Academy (completing 2026)",
+                "EMDR trained — EMDR Academy (2026)",
                 "PACFA Reg. Clinical Counsellor — Psychotherapy and Counselling Federation of Australia",
                 "Background in schools, youth groups and charity sector, including supporting survivors of sexual violence",
               ].map((item) => (

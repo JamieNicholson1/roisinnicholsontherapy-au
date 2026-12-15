@@ -173,7 +173,7 @@ export default function GriefAndLossPage() {
               trauma around how they died, and the practical and emotional
               reality of rebuilding a life that includes your loss rather than
               leaving it behind. I draw on person-centred, trauma-informed and
-              somatic approaches, and use EMDR where it may help.
+              somatic approaches, including EMDR.
             </p>
 
             <div className="bg-secondary rounded-lg p-6 md:p-8">
