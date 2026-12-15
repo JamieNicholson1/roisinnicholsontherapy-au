@@ -139,10 +139,10 @@ export function Header() {
             )
           })}
           <a
-            href="/#waitlist"
+            href="/#book"
             className="inline-flex items-center justify-center rounded-sm bg-primary px-6 py-2.5 font-body text-sm text-primary-foreground hover:bg-primary-dark transition-all duration-200 hover:shadow-md"
           >
-            Join Waitlist
+            Book a free call
           </a>
         </nav>
 
@@ -196,10 +196,10 @@ export function Header() {
             )
           )}
           <a
-            href="/#waitlist"
+            href="/#book"
             className="inline-flex items-center justify-center rounded-sm bg-primary px-6 py-3 font-body text-sm text-primary-foreground hover:bg-primary-dark transition-colors mt-3 w-full"
           >
-            Join Waitlist
+            Book a free call
           </a>
         </nav>
       </div>

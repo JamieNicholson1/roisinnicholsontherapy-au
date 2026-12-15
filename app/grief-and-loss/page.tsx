@@ -214,7 +214,6 @@ export default function GriefAndLossPage() {
 
       <CTASection
         heading="You Don't Have to Carry This Alone"
-        description="I'm welcoming clients across Australia. Join the waitlist and I'll be in touch personally to arrange your first session."
       />
     </>
   )

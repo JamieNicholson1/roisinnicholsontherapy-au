@@ -1,7 +1,4 @@
-import Link from "next/link"
 import { siteConfig } from "@/lib/constants"
-import { InstagramIcon } from "@/components/icons"
-import { WaitlistForm } from "@/components/waitlist-form"
 
 interface CTASectionProps {
   heading?: string
@@ -11,19 +8,16 @@ interface CTASectionProps {
 
 export function CTASection({
   heading = "Ready to Take the First Step?",
-  description = "I\u2019m now welcoming clients across Australia. Spaces are limited \u2014 join the waitlist and I\u2019ll be in touch personally to arrange your first session.",
+  description = "There are spaces now. Book a free 15-minute call, or email me if you would rather write. Ongoing therapy, if we choose to work together, is A$180 per session.",
   compact = false,
 }: CTASectionProps) {
-  const waitlistFull = siteConfig.waitlistFull
-
   return (
     <section
-      id="waitlist"
-      className={`relative bg-primary overflow-hidden ${
+      id="book"
+      className={`relative bg-primary overflow-hidden scroll-mt-24 ${
         compact ? "py-16 md:py-20" : "py-24 md:py-32"
       }`}
     >
-      {/* Subtle decorative elements */}
       <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-white/[0.03] -translate-y-1/2 translate-x-1/2" />
       <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-white/[0.03] translate-y-1/2 -translate-x-1/2" />
 
@@ -38,35 +32,13 @@ export function CTASection({
           </h2>
 
           <p className="font-body text-sm md:text-base text-white/75 leading-relaxed max-w-md mx-auto">
-            {waitlistFull
-              ? "The therapy waitlist is currently full — but you don\u2019t have to wait for support."
-              : description}
+            {description}
           </p>
         </div>
 
-        {waitlistFull && (
-          <div className="max-w-lg mx-auto mb-10 rounded-lg bg-white/15 border border-white/25 p-8 text-center">
-            <p className="font-heading text-xl md:text-2xl text-white leading-snug mb-3">
-              You Don&apos;t Have to Wait
-            </p>
-            <p className="font-body text-sm text-white/75 leading-relaxed mb-6 max-w-md mx-auto">
-              My Grief Support Course is available now, with immediate access to
-              practical tools and guidance created specifically for parents
-              navigating baby loss.
-            </p>
-            <Link
-              href="/grief-course"
-              className="inline-flex items-center justify-center rounded-sm bg-white px-10 py-4 font-body text-sm font-semibold text-[#3B3329] hover:bg-white/90 transition-all duration-200 hover:shadow-xl"
-            >
-              Explore the Grief Support Course
-            </Link>
-          </div>
-        )}
-
-        {/* Before You Enquire — important info */}
-        <div className={`max-w-lg mx-auto mb-10 rounded-lg bg-white/10 border border-white/20 p-6 ${waitlistFull ? "opacity-45" : ""}`}>
+        <div className="max-w-lg mx-auto mb-10 rounded-lg bg-white/10 border border-white/20 p-6">
           <h3 className="font-heading text-lg text-white mb-3 text-center">
-            Before You Enquire
+            Before You Book
           </h3>
           <ul className="space-y-2.5">
             {[
@@ -87,19 +59,25 @@ export function CTASection({
           </ul>
         </div>
 
-        <WaitlistForm variant="dark" disabled={waitlistFull} />
-
-        <div className="text-center mt-10">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href={siteConfig.instagram}
+            href={siteConfig.freeCallUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 font-body text-sm text-white/60 hover:text-white transition-colors"
+            className="inline-flex items-center justify-center rounded-sm bg-white px-8 py-4 font-body text-sm font-medium text-[#3B3329] hover:bg-white/90 transition-all duration-200 hover:shadow-lg w-full sm:w-auto"
           >
-            <InstagramIcon />
-            Follow on Instagram for updates
+            Book a free 15-minute call
+          </a>
+          <a
+            href={`mailto:${siteConfig.email}?subject=A%20question%20before%20booking`}
+            className="inline-flex items-center justify-center rounded-sm border border-white/40 px-8 py-4 font-body text-sm text-white hover:bg-white/10 transition-all duration-200 w-full sm:w-auto"
+          >
+            Email me
           </a>
         </div>
+        <p className="font-body text-xs text-white/60 text-center mt-4">
+          {siteConfig.email}
+        </p>
       </div>
     </section>
   )

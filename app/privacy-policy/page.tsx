@@ -89,7 +89,7 @@ export default function PrivacyPolicyPage() {
                 </h3>
                 <ul className="space-y-2 ml-4">
                   {[
-                    "Name (first and last) when joining the waitlist or making an enquiry",
+                    "Name, when you book a call, email me, or begin therapy",
                     "Email address",
                     "Phone number (if provided)",
                     "Country of residence",
@@ -140,7 +140,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <ul className="space-y-2 ml-4">
                   {[
-                    "To manage the therapy waitlist and contact you when a space becomes available",
+                    "To reply to you and arrange a free introductory call or therapy sessions",
                     "To provide and manage therapy services",
                     "To communicate with you about appointments and your care",
                     "To send you information you have requested (e.g. course details)",
@@ -170,7 +170,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <ul className="space-y-2 ml-4">
                   {[
-                    "Consent — when you submit your details via the waitlist form or subscribe to communications",
+                    "Consent — when you email me, book a call, or ask to hear from me",
                     "Contractual necessity — to provide therapy services you have engaged",
                     "Legitimate interest — to improve our services and respond to enquiries",
                     "Legal obligation — to comply with professional and regulatory requirements",
@@ -203,12 +203,17 @@ export default function PrivacyPolicyPage() {
                     {
                       name: "Mailchimp (Intuit)",
                       purpose:
-                        "Email marketing and waitlist management. Your name, email, phone number, country and insurance preference are stored securely on Mailchimp servers.",
+                        "Used if you ask to receive email updates. Your contact details are stored on Mailchimp servers.",
                     },
                     {
                       name: "Vercel",
                       purpose:
                         "Website hosting and anonymised analytics. No personally identifiable data is collected via analytics.",
+                    },
+                    {
+                      name: "Google Calendar",
+                      purpose:
+                        "If you book a free 15-minute call, the booking page collects the name, email address and time you enter, and sends the confirmation.",
                     },
                     {
                       name: "Secure Video Platform",
@@ -244,7 +249,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <ul className="space-y-2 ml-4">
                   {[
-                    "Waitlist data — retained until you are contacted and either begin therapy or ask to be removed",
+                    "Enquiry and booking details — retained while we are in contact, or removed if you ask and the law allows it",
                     "Therapy records — retained for a minimum of 7 years after the end of the therapeutic relationship, in line with PACFA and insurance requirements",
                     "Email correspondence — retained for as long as necessary for ongoing communication",
                     "Website analytics — anonymised data retained by Vercel in accordance with their data retention policy",
@@ -310,11 +315,10 @@ export default function PrivacyPolicyPage() {
               </h2>
               <div className="space-y-4">
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                  This website uses minimal cookies and local storage:
+                  This website uses minimal cookies:
                 </p>
                 <ul className="space-y-2 ml-4">
                   {[
-                    "Banner dismissal preference — stored in your browser's local storage to remember if you have dismissed the waitlist banner. No personal data is collected.",
                     "We do not use tracking cookies, advertising cookies, or any third-party cookies.",
                     "Vercel Analytics operates without cookies and does not collect personally identifiable information.",
                   ].map((item) => (

@@ -465,7 +465,7 @@ export default function TermsConditionsPage() {
 
                     <div className="bg-secondary rounded-lg p-5 border border-border/40">
                       <h3 className="font-heading text-lg text-foreground mb-3">
-                        Specialised Baby Loss Support (Australia)
+                        Baby Loss Support (Australia)
                       </h3>
                       <div className="space-y-1">
                         {[
@@ -770,7 +770,7 @@ export default function TermsConditionsPage() {
                 <p className="font-body text-sm text-muted-foreground leading-relaxed italic">
                   Remember: seeking professional help is a sign of strength, not
                   weakness. You deserve comprehensive support. If you need help
-                  finding a qualified therapist specialising in baby loss, please
+                  finding a qualified therapist focused on baby loss, please
                   contact Roisin directly.
                 </p>
               </div>

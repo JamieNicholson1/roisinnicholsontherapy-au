@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { CTASection } from "@/components/cta-section"
 import { CheckIcon } from "@/components/icons"
 
@@ -59,7 +60,7 @@ export default function PricingPage() {
                 {[
                   "50-minute session via secure video",
                   "Person-centred approach",
-                  "Specialist baby loss support",
+                  "Baby loss and grief support",
                   "Practical tools and strategies",
                   "Weekly or fortnightly options",
                 ].map((item) => (
@@ -74,10 +75,10 @@ export default function PricingPage() {
               </ul>
 
               <a
-                href="#waitlist"
+                href="#book"
                 className="inline-flex items-center justify-center rounded-sm bg-primary px-8 py-3.5 font-body text-sm font-medium text-primary-foreground hover:bg-primary-dark transition-all duration-200 hover:shadow-md w-full"
               >
-                Join the Waitlist
+                Book a free 15-minute call
               </a>
             </div>
           </div>
@@ -86,16 +87,18 @@ export default function PricingPage() {
           <div className="max-w-2xl mx-auto mt-10 text-center">
             <div className="bg-primary/5 rounded-lg p-6 border border-primary/15">
               <p className="font-body text-sm text-foreground leading-relaxed">
-                The waitlist is now open — join below and I&apos;ll be in touch
-                as soon as a space becomes available. In the meantime, check out
-                my{" "}
-                <a
-                  href="/grief-course"
+                Counsellors are not eligible for a Medicare rebate. Private
+                health rebates, including with Medibank, ahm, Bupa, HCF and
+                Australian Regional Health Group funds, are not available yet.
+                I will update this page when a rebate is
+                something you can actually use.{" "}
+                <Link
+                  href="/guides/medicare-and-private-health"
                   className="text-primary underline underline-offset-2 hover:text-primary-dark transition-colors font-medium"
                 >
-                  Grief Support Course
-                </a>{" "}
-                which is available now.
+                  Read the detail
+                </Link>
+                .
               </p>
             </div>
           </div>
@@ -118,7 +121,7 @@ export default function PricingPage() {
                   {[
                     "50-minute therapeutic session",
                     "Secure, confidential video platform",
-                    "Person-centred specialist support",
+                    "Person-centred support",
                     "Practical tools to use between sessions",
                   ].map((item) => (
                     <li
@@ -168,7 +171,6 @@ export default function PricingPage() {
       {/* CTA */}
       <CTASection
         heading="Ready to Get Started?"
-        description="Join the waitlist and I'll be in touch as soon as a space opens up. In the meantime, my Grief Support Course is available now."
         compact
       />
     </>

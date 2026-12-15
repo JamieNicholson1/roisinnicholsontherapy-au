@@ -236,7 +236,7 @@ export default function AboutPage() {
                 "BACP Accredited psychotherapist (UK) since 2021",
                 "7 years as a qualified counsellor — 2,000+ client hours",
                 "Foundation for Infant Loss — Pregnancy & Infant Loss Training (2024)",
-                "Certified Rainbow Baby Specialist — Foundation for Infant Loss (2024)",
+                "Rainbow Baby certification — Foundation for Infant Loss (2024)",
                 "EMDR training in progress — EMDR Academy (completing 2026)",
                 "PACFA Reg. Clinical Counsellor — Psychotherapy and Counselling Federation of Australia",
                 "Background in schools, youth groups and charity sector, including supporting survivors of sexual violence",
@@ -318,17 +318,17 @@ export default function AboutPage() {
                 Let&apos;s Connect
               </h2>
               <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed mb-4">
-                I&apos;m now welcoming clients across Australia. Spaces are
-                limited &mdash; join the waitlist below and I&apos;ll be in
-                touch personally. You can also follow me on Instagram for
+                I&apos;m welcoming clients across Australia, and there are
+                spaces now. Book a free 15-minute call, or email me if you
+                would rather write. You can also follow me on Instagram for
                 supportive content and updates.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a
-                  href="#waitlist"
+                  href="#book"
                   className="inline-flex items-center justify-center rounded-sm bg-primary px-8 py-3.5 font-body text-sm font-medium text-primary-foreground hover:bg-primary-dark transition-all duration-200 hover:shadow-md"
                 >
-                  Join the Waitlist
+                  Book a free 15-minute call
                 </a>
                 <a
                   href={siteConfig.instagram}

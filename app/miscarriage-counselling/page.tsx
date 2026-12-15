@@ -6,7 +6,7 @@ import { Testimonials, allTestimonials } from "@/components/testimonials"
 export const metadata: Metadata = {
   title: "Miscarriage Counselling Australia — Online Support",
   description:
-    "Online miscarriage counselling across Australia with a specialist baby loss therapist who has lived it. Compassionate support for early pregnancy loss, missed miscarriage, recurrent loss and ectopic pregnancy.",
+    "Online miscarriage counselling across Australia with a baby loss therapist who has lived it. Compassionate support for early pregnancy loss, missed miscarriage, recurrent loss and ectopic pregnancy.",
   alternates: { canonical: "/miscarriage-counselling" },
 }
 
@@ -49,7 +49,7 @@ const structuredData = {
       name: "Miscarriage Counselling",
       serviceType: "Grief counselling",
       description:
-        "Online counselling for miscarriage and early pregnancy loss across Australia, with a specialist baby loss therapist with lived experience.",
+        "Online counselling for miscarriage and early pregnancy loss across Australia, with a baby loss therapist with lived experience.",
       provider: {
         "@id": "https://www.roisinnicholsontherapy.com.au/#organization",
       },
@@ -101,7 +101,7 @@ export default function MiscarriageCounsellingPage() {
             </h1>
             <p className="font-body text-lg text-muted-foreground leading-relaxed">
               Your loss is real, whatever the world calls &ldquo;early.&rdquo;
-              I&apos;m Roisin — a psychotherapist specialising in baby loss,
+              I&apos;m Roisin — a psychotherapist focused on baby loss,
               and a mum who has experienced miscarriage myself. This is a space
               to grieve a baby the world may never have met.
             </p>
@@ -245,7 +245,6 @@ export default function MiscarriageCounsellingPage() {
 
       <CTASection
         heading="You Don't Have to Carry This Alone"
-        description="I'm now welcoming clients across Australia. Join the waitlist and I'll be in touch personally to arrange your first session."
       />
     </>
   )

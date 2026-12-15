@@ -5,7 +5,7 @@ import { CTASection } from "@/components/cta-section"
 export const metadata: Metadata = {
   title: "Stillbirth Support Australia — Counselling With Lived Experience",
   description:
-    "Online stillbirth counselling across Australia with a bereaved mum and specialist baby loss therapist. Support for grief, birth trauma and life after stillbirth, from someone who truly understands.",
+    "Online stillbirth counselling across Australia with a bereaved mum and baby loss therapist. Support for grief, birth trauma and life after stillbirth, from someone who truly understands.",
   alternates: { canonical: "/stillbirth-support" },
 }
 
@@ -48,7 +48,7 @@ const structuredData = {
       name: "Stillbirth Support",
       serviceType: "Grief counselling",
       description:
-        "Online stillbirth counselling across Australia with a bereaved mother and specialist baby loss therapist. Support for grief, birth trauma and life after stillbirth.",
+        "Online stillbirth counselling across Australia with a bereaved mother and baby loss therapist. Support for grief, birth trauma and life after stillbirth.",
       provider: {
         "@id": "https://www.roisinnicholsontherapy.com.au/#organization",
       },
@@ -230,6 +230,13 @@ export default function StillbirthSupportPage() {
               >
                 pregnancy after loss support
               </Link>
+              . If you are looking for words, there is a short guide on{" "}
+              <Link
+                href="/guides/what-to-say-after-a-stillbirth"
+                className="text-primary underline underline-offset-2 hover:text-primary-dark transition-colors"
+              >
+                what to say after a stillbirth
+              </Link>
               .
             </p>
           </div>
@@ -238,7 +245,6 @@ export default function StillbirthSupportPage() {
 
       <CTASection
         heading="Your Baby Matters. So Do You."
-        description="I'm now welcoming clients across Australia. Join the waitlist and I'll be in touch personally to arrange your first session."
       />
     </>
   )

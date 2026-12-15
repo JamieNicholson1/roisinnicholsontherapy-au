@@ -224,6 +224,17 @@ export default function TherapyPage() {
                   openly. And if the dog barks or life happens — that&apos;s
                   okay too. This is a real, human space.
                 </p>
+                <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed">
+                  I see clients in every Australian state and territory, and in
+                  New Zealand.{" "}
+                  <Link
+                    href="/guides/online-counselling-across-australia"
+                    className="text-primary underline underline-offset-2 hover:text-primary-dark transition-colors"
+                  >
+                    How online counselling works if you are not in Perth
+                  </Link>
+                  .
+                </p>
               </div>
             </div>
           </div>
@@ -233,7 +244,6 @@ export default function TherapyPage() {
       {/* CTA */}
       <CTASection
         heading="Interested in Working Together?"
-        description="The waitlist is now open. Pop your email in below and I'll be in touch as soon as a space becomes available."
       />
     </>
   )

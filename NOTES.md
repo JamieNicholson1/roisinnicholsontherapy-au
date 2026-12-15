@@ -40,7 +40,7 @@ Therapy** (Still Held was explored and dropped).
       (gender/age consent). Live on homepage + miscarriage-counselling +
       pregnancy-after-loss pages.
 - [x] **Full qualifications list** — DONE: MA Nottingham 2019, BACP Accred
-      2021, Foundation for Infant Loss 2024, Rainbow Baby Specialist 2024,
+      2021, Foundation for Infant Loss 2024, Rainbow Baby certification 2024,
       EMDR completing Sept 2026, 7 yrs/2,000+ hrs. On About + JSON-LD.
 - [x] **PACFA registration** — DONE (Sep 2026): "PACFA Reg. Clinical
       Counsellor" — exact designation used on legal pages, About, homepage

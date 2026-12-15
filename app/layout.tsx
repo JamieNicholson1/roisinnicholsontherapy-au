@@ -3,7 +3,6 @@ import { Cormorant_Garamond, DM_Sans } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { BannerProvider } from '@/components/banner-provider'
 import { MetaPixel } from '@/components/meta-pixel'
-import { WaitlistBanner } from '@/components/waitlist-banner'
 import { Header } from '@/components/header'
 import { SiteFooter } from '@/components/site-footer'
 import { siteConfig } from '@/lib/constants'
@@ -48,7 +47,7 @@ export const metadata: Metadata = {
     languages: {
       'en-AU': 'https://www.roisinnicholsontherapy.com.au',
       'en-GB': 'https://www.roisinnicholsontherapy.com',
-      'x-default': 'https://www.roisinnicholsontherapy.com',
+      'x-default': 'https://www.roisinnicholsontherapy.com.au',
     },
   },
   openGraph: {
@@ -106,7 +105,7 @@ const structuredData = {
       image: `${siteConfig.url}/images/roisin-icon.jpg`,
       jobTitle: 'Person-Centred Psychotherapist',
       description:
-        'PACFA registered, BACP accredited (UK) person-centred clinical counsellor supporting grief and loss of every kind, with a specialist focus on baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
+        'PACFA registered, BACP accredited (UK) person-centred clinical counsellor supporting grief and loss of every kind, with a particular focus on baby loss, miscarriage, stillbirth and pregnancy after loss. Based in Perth, Western Australia, working online across Australia. 2,000+ client hours over 7 years of qualified practice.',
       alumniOf: {
         '@type': 'CollegeOrUniversity',
         name: 'University of Nottingham',
@@ -131,7 +130,7 @@ const structuredData = {
         },
         {
           '@type': 'EducationalOccupationalCredential',
-          name: 'Certified Rainbow Baby Specialist — Foundation for Infant Loss',
+          name: 'Rainbow Baby certification — Foundation for Infant Loss',
         },
       ],
       knowsAbout: [
@@ -169,7 +168,6 @@ export default function RootLayout({
           Skip to main content
         </a>
         <BannerProvider>
-          <WaitlistBanner />
           <Header />
           <main id="main-content">
             {children}

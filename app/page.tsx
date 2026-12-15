@@ -33,25 +33,35 @@ export default function Home() {
             {/* Brief intro */}
             <p className="font-body text-sm text-muted-foreground leading-relaxed mb-10 max-w-xl">
               Online sessions across Australia, from wherever you feel safest.
-              Spaces are limited &mdash; join the waitlist and I&apos;ll be in
-              touch personally.
+              There are spaces now. Book a free 15-minute call, or email me if
+              you would rather write.
             </p>
 
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="#waitlist"
+                href={siteConfig.freeCallUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-sm bg-primary px-8 py-4 font-body text-sm font-medium text-primary-foreground hover:bg-primary-dark transition-all duration-200 hover:shadow-lg"
               >
-                Join the Waitlist
+                Book a free 15-minute call
               </a>
-              <Link
-                href="/about"
+              <a
+                href={`mailto:${siteConfig.email}?subject=A%20question%20before%20booking`}
                 className="inline-flex items-center justify-center rounded-sm border border-border bg-card/50 px-8 py-4 font-body text-sm text-foreground hover:bg-card transition-all duration-200"
               >
-                Meet Roisin
-              </Link>
+                Email me
+              </a>
             </div>
+            <p className="mt-4">
+              <Link
+                href="/about"
+                className="font-body text-sm text-muted-foreground underline underline-offset-2 hover:text-primary transition-colors"
+              >
+                Or read a little about me first
+              </Link>
+            </p>
 
             {/* Instagram link */}
             <div className="mt-8 flex items-center gap-3">
@@ -115,6 +125,20 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <div className="mt-10 flex items-center justify-center gap-3">
+            <Image
+              src="/images/pacfa-rcc.png"
+              alt="PACFA Registered Clinical Counsellor badge"
+              width={64}
+              height={64}
+              className="rounded-md bg-white"
+            />
+            <p className="font-body text-sm text-muted-foreground text-left leading-relaxed">
+              PACFA Reg. Clinical Counsellor
+              <br />
+              Mrs Roisin Nicholson · 33963
+            </p>
+          </div>
         </div>
       </section>
 
@@ -128,7 +152,7 @@ export default function Home() {
           </div>
           <div className="text-center mb-16">
             <h2 className="font-heading text-3xl md:text-4xl text-foreground text-balance">
-              Specialist Support for Every Kind of Loss
+              Support for Every Kind of Loss
             </h2>
           </div>
 
@@ -233,6 +257,46 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-20 md:py-24 bg-secondary">
+        <div className="mx-auto max-w-3xl px-6">
+          <p className="font-body text-xs tracking-[0.2em] text-primary uppercase mb-4 text-center">
+            Questions
+          </p>
+          <h2 className="font-heading text-3xl md:text-4xl text-foreground leading-tight mb-10 text-center">
+            Before you get in touch
+          </h2>
+          <ul className="space-y-5">
+            {[
+              {
+                href: "/guides/online-counselling-across-australia",
+                label: "Can I see you online from another state?",
+              },
+              {
+                href: "/guides/medicare-and-private-health",
+                label: "Is there a Medicare or private health rebate?",
+              },
+              {
+                href: "/guides/what-to-say-after-a-stillbirth",
+                label: "What can I say after a stillbirth?",
+              },
+              {
+                href: "/guides/what-happens-on-the-free-call",
+                label: "What happens on the free 15-minute call?",
+              },
+            ].map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="font-body text-base text-foreground hover:text-primary transition-colors"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

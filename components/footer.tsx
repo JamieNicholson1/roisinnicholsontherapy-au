@@ -92,6 +92,7 @@ export function Footer() {
                 { label: "About Roisin", href: "/about" },
                 { label: "Therapy", href: "/therapy" },
                 { label: "Pricing", href: "/pricing" },
+                { label: "Questions", href: "/guides" },
               ].map((link) => (
                 <li key={link.label}>
                   <Link
@@ -113,10 +114,10 @@ export function Footer() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="/#waitlist"
+                  href="/#book"
                   className="font-body text-sm text-white/60 hover:text-white transition-colors"
                 >
-                  Join the Waitlist
+                  Book a free call
                 </a>
               </li>
               <li>

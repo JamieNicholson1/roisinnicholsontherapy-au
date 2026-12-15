@@ -5,7 +5,7 @@ const pressItems = [
     title:
       "Grieving abroad: 'Every Irish emigrant expects and dreads the phone call they know will come'",
     description:
-      "Roisin was interviewed as a psychotherapist specialising in grief and baby loss, on mourning from afar and the rituals that help.",
+      "Roisin was interviewed as a psychotherapist focused on grief and baby loss, on mourning from afar and the rituals that help.",
     href: "https://www.irishtimes.com/abroad/2026/03/29/grieving-abroad-every-irish-emigrant-expects-and-dreads-the-phone-call-they-know-will-come/",
   },
   {

@@ -252,7 +252,6 @@ export default function PregnancyAfterLossPage() {
 
       <CTASection
         heading="Grief and Hope Can Live in the Same Heart"
-        description="I'm now welcoming clients across Australia. Join the waitlist and I'll be in touch personally to arrange your first session."
       />
     </>
   )
