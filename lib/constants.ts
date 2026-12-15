@@ -18,6 +18,7 @@ export const siteConfig = {
 export const perinatalLinks = [
   { label: "Miscarriage Counselling", href: "/miscarriage-counselling" },
   { label: "Stillbirth Support", href: "/stillbirth-support" },
+  { label: "TFMR Support", href: "/tfmr-support" },
   { label: "Pregnancy After Loss", href: "/pregnancy-after-loss" },
 ]
 
