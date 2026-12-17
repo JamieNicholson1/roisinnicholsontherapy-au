@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server"
 import { training } from "@/lib/training-config"
-import { getStripe, trainingReadyToSell } from "@/lib/training"
+import { getStripe, trainingReadyToSell, trainingSaleBlocker } from "@/lib/training"
 
 export const runtime = "nodejs"
 
@@ -14,7 +14,10 @@ function originFrom(request: Request) {
 export async function POST(request: Request) {
   if (!trainingReadyToSell()) {
     return NextResponse.json(
-      { error: "This training is not on sale just yet. Please email me and I will help." },
+      {
+        error: "This training is not on sale just yet. Please email me and I will help.",
+        missing: trainingSaleBlocker(),
+      },
       { status: 503 }
     )
   }

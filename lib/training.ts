@@ -39,8 +39,17 @@ export function trainingVideoSrc() {
   return null
 }
 
+export function trainingSaleBlocker() {
+  if (!getStripe()) return "stripe"
+  if (!process.env.TRAINING_LINK_SECRET) return "link"
+  if (!trainingVideoSrc()) return "video"
+  if (!process.env.RESEND_API_KEY) return "resend"
+  if (!process.env.TRAINING_EMAIL_FROM) return "from"
+  return null
+}
+
 export function trainingReadyToSell() {
-  return Boolean(getStripe() && process.env.TRAINING_LINK_SECRET && trainingVideoSrc() && emailConfigured())
+  return trainingSaleBlocker() === null
 }
 
 function emailConfigured() {
