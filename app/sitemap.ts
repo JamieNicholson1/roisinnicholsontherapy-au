@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/guides/what-to-say-after-a-miscarriage", priority: 0.7 },
     { path: "/guides/what-happens-on-the-free-call", priority: 0.7 },
     { path: "/grief-course", priority: 0.7 },
+    { path: "/training/working-with-baby-loss", priority: 0.8 },
     { path: "/privacy-policy", priority: 0.2 },
     { path: "/terms-conditions", priority: 0.2 },
   ]

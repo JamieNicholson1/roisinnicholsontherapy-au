@@ -35,6 +35,7 @@ export const navLinks: NavLink[] = [
   { label: "Therapy", href: "/therapy" },
   { label: "Pricing", href: "/pricing" },
   { label: "Grief Course", href: "/grief-course" },
+  { label: "For Therapists", href: "/training/working-with-baby-loss" },
 ]
 
 export const serviceLinks = [

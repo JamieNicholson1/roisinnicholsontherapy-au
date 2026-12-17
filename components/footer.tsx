@@ -93,6 +93,7 @@ export function Footer() {
                 { label: "Therapy", href: "/therapy" },
                 { label: "Pricing", href: "/pricing" },
                 { label: "Questions", href: "/guides" },
+                { label: "For Therapists", href: "/training/working-with-baby-loss" },
               ].map((link) => (
                 <li key={link.label}>
                   <Link

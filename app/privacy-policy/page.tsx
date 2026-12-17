@@ -220,6 +220,16 @@ export default function PrivacyPolicyPage() {
                       purpose:
                         "Online therapy sessions are conducted via an encrypted, GDPR-compliant video platform.",
                     },
+                    {
+                      name: "Stripe",
+                      purpose:
+                        "Processes payment for the therapist training. Stripe receives your name, email address and payment details.",
+                    },
+                    {
+                      name: "Resend",
+                      purpose:
+                        "Sends the purchase confirmation, password reset and certificate emails for the therapist training.",
+                    },
                   ].map((service) => (
                     <div
                       key={service.name}
@@ -384,8 +394,8 @@ export default function PrivacyPolicyPage() {
                 12. International Data Transfers
               </h2>
               <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                Some of our third-party service providers (such as Mailchimp and
-                Vercel) may process data outside Australia. Where this occurs, we
+                Some of our third-party service providers (such as Mailchimp,
+                Vercel, Stripe and Resend) may process data outside Australia. Where this occurs, we
                 ensure appropriate safeguards are in place, including Standard
                 Contractual Clauses or adequacy decisions, to protect your data
                 in accordance with the Privacy Act 1988 (Cth).
