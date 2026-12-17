@@ -10,7 +10,7 @@ const RESET_SECONDS = 60 * 60
 const scryptAsync = promisify(scrypt)
 
 export function getStripe() {
-  const key = process.env.STRIPE_SECRET_KEY
+  const key = process.env.STRIPE_SECRET_KEY?.trim().replace(/^["']|["']$/g, "")
   if (!key) return null
   return new Stripe(key)
 }

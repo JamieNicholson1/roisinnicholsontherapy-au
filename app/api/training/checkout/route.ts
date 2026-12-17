@@ -1,17 +1,11 @@
 import { NextResponse } from "next/server"
+import { siteConfig } from "@/lib/constants"
 import { training } from "@/lib/training-config"
 import { getStripe, trainingReadyToSell, trainingSaleBlocker } from "@/lib/training"
 
 export const runtime = "nodejs"
 
-function originFrom(request: Request) {
-  const url = new URL(request.url)
-  const proto = request.headers.get("x-forwarded-proto") ?? url.protocol.replace(":", "")
-  const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? url.host
-  return `${proto}://${host}`
-}
-
-export async function POST(request: Request) {
+export async function POST() {
   if (!trainingReadyToSell()) {
     return NextResponse.json(
       {
@@ -30,15 +24,13 @@ export async function POST(request: Request) {
     )
   }
 
-  const origin = originFrom(request)
-
   try {
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
       customer_creation: "always",
       billing_address_collection: "auto",
-      success_url: `${origin}/api/training/enter?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${origin}${training.path}`,
+      success_url: `${siteConfig.url}/api/training/enter?session_id={CHECKOUT_SESSION_ID}`,
+      cancel_url: `${siteConfig.url}${training.path}`,
       metadata: { product: training.productId },
       line_items: [
         {
@@ -65,9 +57,13 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ url: session.url })
   } catch (error) {
-    console.error("Training checkout failed", error)
+    const detail = error as { code?: string; type?: string; message?: string }
+    console.error("Training checkout failed", detail.type, detail.code, detail.message)
     return NextResponse.json(
-      { error: "The payment page could not be opened. Please try again." },
+      {
+        error: "The payment page could not be opened. Please try again.",
+        code: detail.code ?? detail.type ?? "unknown",
+      },
       { status: 500 }
     )
   }
